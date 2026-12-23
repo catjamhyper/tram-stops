@@ -1,7 +1,12 @@
-import { ThemeToggle } from '@/components/ui';
 import Box from '@mui/material/Box';
+import { useStops } from './features/stops/api/get-stops';
+import { Typography } from '@mui/material';
 
 export default function App() {
+    const { data, isPending, isError } = useStops();
+
+    if (isPending || isError) return;
+
     return (
         <Box
             sx={{
@@ -11,9 +16,7 @@ export default function App() {
                 display: 'flex',
             }}
         >
-            <Box sx={{ ml: 'auto' }}>
-                <ThemeToggle />
-            </Box>
+            <Typography>{JSON.stringify(data, null, 2)}</Typography>
         </Box>
     );
 }
