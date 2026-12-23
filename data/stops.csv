@@ -1,0 +1,1632 @@
+tramtracker_id,gtfs_stop_id,tramtracker_name,gtfs_name,check,route,direction
+1010,4474,35 St Georges Rd,St Georges Rd/Miller St #35,,11,down
+1022,19676,22 Toorak Rd,Toorak Rd/St Kilda Rd #22,,"16, 3, 5, 58, 6, 64, 67, 72",up
+1023,19575,23 Arthur St,Arthur St/St Kilda Rd #23,,"16, 3, 5, 6, 64, 67, 72",up
+1024,19574,24 Leopold St,Leopold St/St Kilda Rd #24,,"16, 3, 5, 6, 64, 67, 72",up
+1025,19573,25 Commercial Rd,Commercial Rd/St Kilda Rd #25,,"16, 3, 5, 6, 64, 67, 72",up
+1026,19572,26 Moubray St,Moubray St/St Kilda Rd #26,,"16, 3, 5, 6, 64, 67",up
+1027,46879,27 High St,High St/St Kilda Rd #27,,"16, 3, 5, 6, 64, 67",up
+1029,19569,29 Union St,Union St/St Kilda Rd #29,,"16, 3, 5, 64, 67",up
+1030,19568,30 St Kilda Junction,St Kilda Junction/St Kilda Rd #30,,"16, 3, 5, 64, 67",up
+1031,19704,31 Barkly St,Barkly St/St Kilda Rd #31,,"3, 67",up
+1032,19702,32 Alma Rd,Alma Rd/St Kilda Rd #32,,"3, 67",up
+1033,19700,33 Argyle St,Argyle St/St Kilda Rd #33,,"3, 67",up
+1034,19698,34 Inkerman St,Inkerman St/St Kilda Rd #34,,"3, 67",up
+1035,21963,35 Carlisle St,Carlisle St/St Kilda Rd #35,,"3, 67",up
+1036,18364,36 St Kilda Primary School,St Kilda Primary School/Brighton Rd #36,,67,up
+1038,18365,38 Wimbledon Ave,Wimbledon Ave/Brighton Rd #38,,67,up
+1039,18367,39 Glen Eira Rd,Glen Eira Rd/Brighton Rd #39,,67,up
+1040,18368,40 Scott St,Scott St/Brighton Rd #40,,67,up
+1041,18369,41 Coleridge St,Coleridge St/Brighton Rd #41,,67,up
+1042,18370,42 Hotham St,Hotham St/Brighton Rd #42,,67,up
+1043,18371,43 Brighton Rd,Brighton Rd/Glenhuntly Rd #43,,67,up
+1044,18372,44 Elsternwick Station,Elsternwick Station/Glenhuntly Rd #44,,67,up
+1045,18373,45 Elsternwick Shopping Centre,Elsternwick Shopping Centre/Glenhuntly Rd #45,,67,up
+1046,18374,46 Orrong Rd,Orrong Rd/Glenhuntly Rd #46,,67,up
+1047,18375,47 Shoobra Rd,Shoobra Rd/Glenhuntly Rd #47,,67,up
+1048,18376,48 Parkside St,Parkside St/Glenhuntly Rd #48,,67,up
+1049,18392,49 Kooyong Rd,Kooyong Rd/Glenhuntly Rd #49,,67,up
+1050,18393,50 Royal Pde,Royal Pde/Glenhuntly Rd #50,,67,up
+1051,18394,51 Hawthorn Rd,Hawthorn Rd/Glenhuntly Rd #51,,67,up
+1052,18395,52 Jasmine St,Jasmine St/Glenhuntly Rd #52,,67,up
+1053,18396,53 Glenhuntly Tram Depot,Glenhuntly Tram Depot/Glenhuntly Rd #53,,67,up
+1054,18397,54 Bambra Rd,Bambra Rd/Glenhuntly Rd #54,,67,up
+1055,18398,55 Fallon St,Fallon St/Glenhuntly Rd #55,,67,up
+1056,18399,56 Kean St,Kean St/Glenhuntly Rd #56,,67,up
+1057,18400,57 Laura St,Laura St/Glenhuntly Rd #57,,67,up
+1058,18401,58 Booran Rd,Booran Rd/Glenhuntly Rd #58,,67,up
+1060,18403,60 Glenhuntly Shops,Glenhuntly Shops/Glenhuntly Rd #60,,67,up
+1061,18404,61 Glenhuntly Station,Glen Huntly Station/Glen Huntly Rd  #61,yes,67,up
+1062,18405,62 Grange Rd,Grange Rd/Glenhuntly Rd #62,,67,up
+1063,18406,63 Maroona Rd,Maroona Rd/Glenhuntly Rd #63,,67,up
+1064,18407,64 Mernda Ave,Mernda Ave/Glenhuntly Rd #64,,67,up
+1065,18408,65 Mimosa Rd,Mimosa Rd/Glenhuntly Rd #65,,67,up
+1066,18409,66 Glenhuntly Rd,Glenhuntly Rd/Truganini Rd #66,,67,up
+1067,18410,67 Centre Rd,Centre Rd/Truganini Rd #67,,67,up
+1068,18411,68 Koornang Rd,Carnegie/Truganini Rd #68,yes,67,"down, up"
+1070,19118,35 Brighton Rd,Brighton Rd/Carlisle St #35,,"16, 3",up
+1071,19115,36 St Kilda Town Hall,St Kilda Town Hall/Carlisle St #36,,"16, 3",up
+1072,20597,37 Chapel St,Chapel St/Carlisle St #37,,"16, 3",up
+1073,20598,38 Balaclava Station,Balaclava Station/Carlisle St #38,,"16, 3",up
+1074,20599,39 Carlisle Ave,Carlisle Ave/Carlisle St #39,,"16, 3",up
+1075,20647,40 Hotham St & Carlisle St,Hotham St/Balaclava Rd #40,,"16, 3",up
+1076,20648,41 Vadlure Ave,Vadlure Ave/Balaclava Rd #41,,"16, 3",up
+1077,21042,42 Sidwell Ave,Sidwell Ave/Balaclava Rd #42,,"16, 3",up
+1078,21057,43 Orrong Rd,Orrong Rd/Balaclava Rd #43,,"16, 3",up
+1079,21058,44 Ontario Rd,Otira Rd/Balaclava Rd #44,yes,"16, 3",up
+1080,21059,45 Kent Gr,Kent Gr/Balaclava Rd #45,,"16, 3",up
+1081,21060,46 Kooyong Rd & Balaclava Rd,Kooyong Rd/Balaclava Rd #46,,"16, 3",up
+1082,18468,47 Elmhurst Rd,Elmhurst Rd/Balaclava Rd #47,,"16, 3",up
+1083,18464,51 Hawthorn Rd,Hawthorn Rd/Balaclava Rd #51,,3,up
+1084,18463,52 Caulfield Park Bowling Club,Caulfield Park Bowling Club/Balaclava Rd #52,,3,up
+1085,18462,53 Caulfield Park,Caulfield Park/Balaclava Rd #53,,3,up
+1086,18461,54 Kambrook Rd,Kambrook Rd/Balaclava Rd #54,,3,up
+1087,18460,55 Balaclava Rd,Balaclava Rd/Normanby Rd #55,,3,up
+1088,18459,56 Caulfield Racecourse,Caulfield Racecourse/Normanby Rd #56,,3,up
+1089,18457,57 Caulfield Station,Caulfield Station/Derby Rd #57,,3,up
+1091,18456,59 Dandenong Rd,Dandenong Rd/Waverley Rd #59,,3,up
+1092,18455,60 Burke Rd,Burke Rd/Waverley Rd #60,,3,up
+1093,18454,61 Tennyson St,Tennyson St/Waverley Rd #61,,3,up
+1094,18453,62 Macgregor St,The Avenue/Waverley Rd #62,yes,3,up
+1095,18452,63 Hughes St,Hughes St/Waverley Rd #63,,3,up
+1096,18451,64 Darling Rd & Waverley Rd,Darling Rd/Waverley Rd #64,yes,3,"down, up"
+1101,19567,31 Queens Way,Upton Rd/Queens Way #31,,"5, 64",up
+1102,18449,32 Chapel St,Chapel St/Dandenong Rd #32,,"5, 64",up
+1103,18448,33 Hornby St,Hornby St/Dandenong Rd #33,,"5, 64",up
+1104,18447,34 Westbury St,Westbury St/Dandenong Rd #34,,"5, 64",up
+1105,18446,35 Williams Rd & Dandenong Rd,Williams Rd/Dandenong Rd #35,,"5, 64",up
+1106,18445,36 Alexandra St,Alexandra St/Dandenong Rd #36,,"5, 64",up
+1107,18444,37 Lansdowne Rd,Lansdowne Rd/Dandenong Rd #37,,"5, 64",up
+1108,18443,38 Orrong Rd,Orrong Rd/Dandenong Rd #38,,"5, 64",up
+1110,18441,40 Wattletree Rd,Wattletree Rd/Dandenong Rd #40,,"5, 64",up
+1112,18439,42 Kooyong Rd,Kooyong Rd/Dandenong Rd #42,,"5, 64",up
+1113,18438,43 Matlock Ct,Matlock Ct/Dandenong Rd #43,,"5, 64",up
+1114,18437,44 Bailey Ave,Bailey Ave/Dandenong Rd #44,,"5, 64",up
+1115,18432,48A Dandenong Rd,Dandenong Rd/Hawthorn Rd #48A,,"16, 64","down, up"
+1116,18431,49 Wanda Rd,Wanda Rd/Hawthorn Rd #49,,"16, 64","down, up"
+1117,18430,50 Inkerman Rd,Inkerman Rd/Hawthorn Rd #50,,"16, 64","down, up"
+1118,18429,51 Balaclava Rd,Balaclava Rd/Hawthorn Rd #51,,64,up
+1119,18428,52 Halstead St & Hawthorn Rd,Halstead St/Hawthorn Rd #52,,64,up
+1120,18427,53 Crotonhurst Ave,Crotonhurst Ave/Hawthorn Rd #53,,64,up
+1121,18426,54 Glen Eira Rd,Glen Eira Rd/Hawthorn Rd #54,,64,up
+1122,18425,55 Sylverly Gr,Sylverly Gr/Hawthorn Rd #55,,64,up
+1123,18424,56 Lockhart St,Lockhart St/Hawthorn Rd #56,,64,up
+1124,18423,57 Glenhuntly Rd,Glenhuntly Rd/Hawthorn Rd #57,,64,up
+1125,18422,58 Sycamore St,Sycamore St/Hawthorn Rd #58,,64,up
+1126,18421,59 Princes Park,Princes Park/Hawthorn Rd #59,,64,up
+1127,18420,60 Dover St,Dover St/Hawthorn Rd #60,,64,up
+1128,18419,61 Raynes St,Raynes St/Hawthorn Rd #61,,64,up
+1129,18418,62 Gardenvale Rd,Gardenvale Rd/Hawthorn Rd #62,,64,up
+1130,18417,63 North Rd,North Rd/Hawthorn Rd #63,,64,up
+1131,18416,64 Taylor St,Taylor St/Hawthorn Rd #64,,64,up
+1132,18415,65 Davey Ave,Davey Ave/Hawthorn Rd #65,,64,up
+1133,18414,66 Union St,Union St/Hawthorn Rd #66,,64,up
+1134,18413,67 Howell St,Howell St/Hawthorn Rd #67,,64,up
+1135,18412,68 East Brighton,East Brighton/Hawthorn Rd #68,yes,64,"down, up"
+1137,12599,42 Kooyong Rd,Kooyong Rd/Wattletree Rd #42,,5,up
+1138,11285,43 Egerton Rd,Egerton Rd/Wattletree Rd #43,,5,up
+1139,10371,44 Duncraig Ave,Duncraig Ave/Wattletree Rd #44,,5,up
+1140,10311,45 Glenferrie Rd,Glenferrie Rd/Wattletree Rd #45,,5,up
+1141,9156,46 Soudan St,Soudan St/Wattletree Rd #46,,5,up
+1142,8345,47 Cabrini Hospital ,Cabrini Hospital/Wattletree Rd #47,,5,up
+1143,7354,48 Dixon St,Dixon St/Wattletree Rd #48,,5,up
+1144,2232,49 Tooronga Rd,Tooronga Rd/Wattletree Rd #49,,5,up
+1145,1789,50 Vincent St & Wattletree Rd,Vincent St/Wattletree Rd #50,,5,up
+1146,1696,51 Nott St,Nott St/Wattletree Rd #51,,5,up
+1147,1575,52 Burke Rd,Burke Rd/Wattletree Rd #52,yes,5,"down, up"
+1150,17606,28 Punt Rd,Punt Rd/High St #28,,6,up
+1151,17605,29 Perth St,Perth St/High St #29,,6,up
+1152,17604,30 Prahran Station,Prahran Station/High St #30,,6,up
+1153,17603,31 Chapel St,Chapel St/High St #31,,6,up
+1154,17602,32 Hornby St,Hornby St/High St #32,,6,up
+1155,16778,33 Prahran RSL,Prahran RSL/High St  #33,,6,up
+1156,16777,34 Lewisham Rd,Lewisham Rd/High St #34,,6,up
+1157,16776,35 Williams Rd,Williams Rd/High St #35,,6,up
+1158,16775,36 Chatsworth Rd & High St,Chatsworth Rd/High St #36,,6,up
+1159,16774,37 Airlie Ave,Airlie Ave/High St #37,,6,up
+1160,16773,38 Orrong Rd,Orrong Rd/High St #38,,6,up
+1161,16772,39 Auburn Gr & High St,Auburn Gr/High St #39,,6,up
+1162,16771,40 Armadale Station,Armadale Station/High St #40,,6,up
+1163,16770,41 Kooyong Rd,Kooyong Rd/High St #41,,6,up
+1164,16769,42 Huntingtower Rd,Huntingtower Rd/High St #42,,6,up
+1165,16768,43 Mercer Rd,Mercer Rd/High St #43,,6,up
+1166,16767,44 Glenferrie Rd,Glenferrie Rd/High St #44,,6,up
+1167,16766,45 De La Salle College,De La Salle College/High St #45,,6,up
+1168,16765,46 Fraser St,Fraser St/High St #46,,6,up
+1169,16764,47 Dixon St,Dixon St/High St #47,,6,up
+1170,16762,48 Tooronga Rd,Tooronga Rd/High St #48,,6,up
+1171,16761,49 Harold Holt Swim Centre ,Harold Holt Swim Centre/High St #49,,6,up
+1172,16760,50 Belmont Ave & High St,Belmont Ave/High St #50,,6,up
+1173,16759,51 Burke Rd,Burke Rd/High St #51,,6,up
+1174,16758,52 Boyanda Rd,Boyanda Rd/High St #52,,6,up
+1175,16757,53 Malvern Rd,Malvern Rd/High St #53,yes,6,"down, up"
+1180,4126,130A Raglan St,Raglan St/Clarendon St #130a,,12,up
+1201,19368,135 Bell St,Bell St/Nicholson St #135,yes,1,"down, up"
+1202,19367,134 Merribell Ave,Merribell Ave/Nicholson St #134,,1,down
+1203,19366,133 Harding St,Harding St/Nicholson St #133,,1,down
+1204,19365,132 Crozier St,Crozier St/Nicholson St #132,,1,down
+1205,19364,131 Rennie St,Rennie St/Nicholson St #131,,1,down
+1206,19363,130 The Avenue & Nicholson St,The Avenue/Nicholson St #130,,1,down
+1207,19358,129 Moreland Rd & Holmes St,Moreland Rd/Holmes St #129,,6,down
+1208,19356,128 Mitchell St & Holmes St,Mitchell St/Holmes St #128,,"1, 6",down
+1209,19355,127 Albion St,Albion St/Holmes St #127,,"1, 6",down
+1210,19354,126 Stewart St,Stewart St/Lygon St #126,,"1, 6",down
+1211,19353,125 Blyth St,Blyth St/Lygon St #125,,"1, 6",down
+1212,19352,124 Victoria St,Victoria St/Lygon St #124,,"1, 6",down
+1213,19351,123 Albert St,Albert St/Lygon St #123,,"1, 6",down
+1214,19350,122 Glenlyon Rd,Glenlyon Rd/Lygon St #122,,"1, 6",down
+1215,19349,121 Weston St,Weston St/Lygon St #121,,"1, 6",down
+1216,19348,120 Brunswick Rd,Brunswick Rd/Lygon St #120,,"1, 6",down
+1218,19346,118 Pigdon St,Pigdon St/Lygon St #118,,"1, 6",down
+1219,19345,117 Richardson St,Richardson St/Lygon St #117,,"1, 6",down
+1220,19344,116 Fenwick St,Fenwick St/Lygon St #116,,"1, 6",down
+1221,19343,115 Melbourne Cemetery,Melbourne Cemetery/Lygon St #115,,"1, 6",down
+1222,19342,114 Princes St,Princes St/Lygon St #114,,"1, 6",down
+1223,19341,113 Lytton St,Lytton St/Lygon St #113,,"1, 6",down
+1224,19340,112 Elgin St,Lygon St/Elgin St #112,,"1, 6",down
+1227,18227,17 Sturt St,Arts Precinct/Sturt St #17,,"1, 16, 67, 72",up
+1228,18226,18 Grant St,Grant St/Sturt St #18,,"1, 16, 67, 72",up
+1229,18225,19 Miles St,Miles St/Sturt St #19,,"1, 16, 67, 72",up
+1230,18224,20 Kings Way,Kings Way/Sturt St #20,,"1, 16, 67, 72",up
+1232,18481,22 Dorcas St & Eastern Rd,Dorcas St/Eastern Rd #22,,1,up
+1233,18482,23 Moray St,Moray St/Park St #23,,1,up
+1234,18483,24 Clarendon St,Clarendon St/Park St #24,,1,up
+1235,18484,25 Cecil St,Cecil St/Park St #25,,1,up
+1236,18573,26 Ferrars St,Ferrars St/Park St #26,,1,up
+1237,18658,27 Montague St,Park St/Montague St #27,,1,up
+1238,18659,28 Bridport St,Montague St/Bridport St #28,,1,up
+1239,18660,29 Merton St,Merton St/Victoria Ave #29,,1,up
+1240,18661,30 Richardson St,Richardson St/Victoria Ave #30,,1,up
+1241,18662,31 Graham St & Victoria Ave,Graham St/Victoria Ave #31,,1,up
+1242,18663,32 Beaconsfield Pde,Beaconsfield Pde/Victoria Ave #32,yes,1,"down, up"
+1253,18064,24 Elliott Ave & Royal Park,Elliott Ave/Royal Park #24,,58,down
+1254,18065,25 State Netball Hockey Centre,State Netball Hockey Centre/Royal Park #25,,58,down
+1255,18066,26 Melbourne Zoo,Melbourne Zoo/Royal Park #26,,58,down
+1256,18067,27 Royal Park Station,Royal Park Station/Royal Park #27,,58,down
+1258,18068,28 Park St,Park St/Royal Park #28,,58,down
+1259,18069,29 Brunswick Rd,Brunswick Rd/Grantham St #29,,58,down
+1260,18071,30 Union Square Shopping Centre,Union Square Shopping Centre/Grantham St #30,,58,down
+1261,18072,31 Dawson St & Gratham St,Grantham St/Dawson St #31,,58,down
+1263,49276,33 Daly St & Dawson St,Daly St/Dawson St #33,,58,down
+1264,18075,34 Smith St,Smith St/Melville Rd #34,,58,down
+1265,18076,35 Victoria St,Victoria St/Melville Rd #35,,58,down
+1266,18077,36 Hope St,Hope St/Melville Rd #36,,58,down
+1267,18078,37 Albion St,Albion St/Melville Rd #37,,58,down
+1268,18079,38 Jacobs Reserve ,Jacobs Reserve/Melville Rd #38,,58,down
+1270,18081,40 Moreland Rd,Moreland Rd/Melville Rd #40,,58,down
+1271,49275,41 Woodlands Ave & Melville Rd,Woodlands Ave/Melville Rd #41,,58,down
+1272,18083,42 Reynard St,Reynard St/Melville Rd #42,,58,down
+1273,18084,43 Princes Tce,Princes Tce/Melville Rd #43,,58,down
+1274,18085,44 Brearley Pde,Brearley Pde/Melville Rd #44,,58,down
+1275,18086,45 Bell St,Bell St/Melville Rd #45,yes,58,"down, up"
+1281,17959,20 Melrose St,Melrose St/Flemington Rd #20,,"57, 59",down
+1283,19259,22 Flemington Bridge Station,Flemington Bridge Station/Flemington Rd #22,,"57, 59",down
+1284,19260,23 Djerring Flemington Hub,Djerring Flemington Hub/Mt Alexander Rd  #23,,"57, 59",down
+1285,19261,24 Mooltan St,Mooltan St/Mt Alexander Rd #24,,"57, 59",down
+1286,19262,25 Mount Alexander College,Mount Alexander College/Mt Alexander Rd #25,,"57, 59",down
+1288,19264,27 Essendon Tram Depot,Essendon Tram Depot/Mt Alexander Rd #27,,59,down
+1289,19265,28 Middle St,Middle St/Mt Alexander Rd #28,,59,down
+1290,46895,29 Bank Street,Bank St/Mt Alexander Rd #29,,59,down
+1292,19268,31 Montgomery St,Montgomery St/Mt Alexander Rd #31,,59,down
+1294,19269,32 Moonee Ponds Junction,Moonee Ponds Junction/Pascoe Vale Rd #32,,"59, 82","down, up"
+1295,19270,34 Moonee Valley Civic Centre,Moonee Valley Civic Centre/Pascoe Vale Rd #34,,59,down
+1296,46897,35 Queens Park & Pascoe Vale Rd,Queens Park/Pascoe Vale Rd #35,,59,down
+1298,46899,37 Buckley St,Buckley St/Pascoe Vale Rd #37,,59,down
+1299,19274,38 Pascoe Vale Rd,Pascoe Vale Rd/Fletcher St #38,,59,down
+1301,46901,40 Forbes Street,Forbes St/Fletcher St #40,,59,down
+1302,19277,41 Essendon Station,Essendon Station/Napier St #41,,59,down
+1303,19376,42 Grice Cr & Mt Alexander Rd,Grice Cres/Mt Alexander Rd #42,,59,down
+1304,19467,43 Brewster St,Brewster St/Mt Alexander Rd #43,,59,down
+1305,19468,44 Thorn St,Thorn St/Mt Alexander Rd #44,,59,down
+1306,19469,45 Glass St,Glass St/Mt Alexander Rd #45,,59,down
+1308,19470,47 Mt Alexander Rd,Mt Alexander Rd/Keilor Rd #47,,59,down
+1309,19471,48 Service St,Service St/Keilor Rd #48,,59,down
+1310,19472,49 Essendon North Primary School,Essendon North PS/Keilor Rd #49,,59,down
+1311,19473,50 Cooper St,Cooper St/Keilor Rd #50,,59,down
+1312,21196,51 Bradshaw St,Bradshaw St/Keilor Rd #51,,59,down
+1313,22305,52 Treadwell Rd,Hoffmans Rd/Keilor Rd #52,yes,59,down
+1314,19475,53 Keilor Rd,Keilor Rd/Matthews Ave #53,,59,down
+1315,19477,54 Matthews Ave,Fullarton Rd/Matthews Ave #54,,59,down
+1316,19478,55 Cameron St,Cameron St/Matthews Ave #55,,59,down
+1317,19479,56 Earl St,Earl St/Matthews Ave #56,,59,down
+1318,19480,57 Hawker St,Hawker St/Matthews Ave #57,,59,down
+1319,19481,58 Marshall Rd,Marshall Rd/Matthews Ave #58,,59,down
+1320,19482,59 Matthews Ave,Airport West/Matthews Ave #59,yes,59,"down, up"
+1322,46892,22 Boundary Rd,Boundary Rd/Racecourse Rd #22,,57,down
+1323,17957,23 Stubbs St,Stubbs St/Racecourse Rd #23,,57,down
+1324,17956,24 Victoria St,Victoria St/Racecourse Rd #24,,57,down
+1325,17955,25 Wellington St,Wellington St/Racecourse Rd #25,,57,down
+1326,17954,26 Newmarket Station & Racecourse Rd,Newmarket Station/Racecourse Rd #26,,57,down
+1328,46894,28 Smithfield Road,Smithfield Rd/Racecourse Rd #28,,57,down
+1330,17951,30 Flemington Racecourse,Flemington Racecourse/Epsom Rd #30,,57,down
+1332,17949,32 Sandown Rd,Sandown Rd/Epsom Rd #32,,57,down
+1333,17948,33 Melbourne Showgrounds,Melbourne Showgrounds/Union Rd #33,,57,down
+1335,17946,35 Bloomfield Rd,Bloomfield Rd/Union Rd #35,,57,down
+1336,17945,36 St Leonards Rd,St Leonards Rd/Union Rd #36,,57,down
+1337,17938,37 Union Rd,Union Rd/Maribyrnong Rd #37,,"57, 82",down
+1338,17937,38 Hotham St,Hotham St/Maribyrnong Rd #38,,"57, 82",down
+1339,17936,39 Bowen St,Bowen St/Maribyrnong Rd #39,,"57, 82",down
+1340,17935,40 Epsom Rd,Epsom Rd/Maribyrnong Rd #40,,"57, 82",down
+1342,1083,42 Clyde St,Clyde St/Raleigh Rd #42,,"57, 82",down
+1343,4945,43 Van Ness Ave,Van Ness Ave/Raleigh Rd #43,,"57, 82",down
+1344,13995,44 Barb St,Barb St/Raleigh Rd #44,,"57, 82",down
+1345,15559,45 Randall St,Randall St/Raleigh Rd #45,,"57, 82",down
+1346,17917,46 Rosamond Rd,Rosamond Rd/Raleigh Rd #46,,"57, 82",down
+1348,22320,48 Wests Rd,Wests Rd/Cordite Ave #48,,57,down
+1349,17944,49 Central Park Ave,Central Park Ave/Cordite Ave #49,yes,57,"down, up"
+1353,4450,13 Gertrude St,Gertrude St/Brunswick St #13,,"11, 86",down
+1354,4451,14 King William St,King William St/Brunswick St #14,,"11, 86",down
+1355,4452,15 St David St,St David St/Brunswick St #15,,"11, 86",down
+1356,4453,16 Johnston St,Johnston St/Brunswick St #16,,"11, 86",down
+1357,4454,17 Leicester St,Leicester St/Brunswick St #17,,"11, 86",down
+1358,4455,18 Alexandra Pde,Alexandra Pde/Brunswick St #18,,"11, 86",down
+1359,4456,19 Newry St,Newry St/Brunswick St #19,,"11, 86",down
+1360,4457,20 Fitzroy Bowls Club,Fitzroy Bowls Club/Brunswick St #20,,"11, 86",down
+1361,4458,21 Alfred Cres,Alfred Cres/St Georges Rd #21,,"11, 86",down
+1362,22559,22 Scotchmer St,Scotchmer St/St Georges Rd #22,,"11, 86",down
+1363,4460,23 Park St,Park St/St Georges Rd #23,,"11, 86",down
+1364,4461,24 Holden St,Holden St/St Georges Rd #24,,"11, 86",down
+1365,4462,25 Miller St,Miller St/St Georges Rd #25,,"11, 86",down
+1366,4463,26 Clarke St,Clarke St/St Georges Rd #26,,"11, 86",down
+1367,4464,27 Westbourne Gv,Westbourne Gr/St Georges Rd #27,,"11, 86",down
+1368,4465,28 Sumner Ave,Sumner Ave/St Georges Rd #28,,"11, 86",down
+1369,4466,29 Arthurton Rd,Arthurton Rd/St Georges Rd #29,,"11, 86",down
+1370,4468,30 Gladstone Ave,Gladstone Ave/St Georges Rd #30,,"11, 86",down
+1371,4469,31 Gadd St,Gadd St/St Georges Rd #31,,"11, 86",down
+1372,4470,32 Normanby Ave,Normanby Ave/St Georges Rd #32,,"11, 86",down
+1373,4471,33 Hutton St,Hutton St/St Georges Rd #33,,"11, 86",down
+1374,4472,34 New Preston Depot,Miller St/St Georges Rd #34,yes,"11, 86",down
+1376,4473,36 Devon St,Devon St/Miller St #36,,11,down
+1377,4475,37 Miller St Shopping Centre,Miller St/Gilbert Rd #37,,11,down
+1378,4476,38 Oakover Rd,Oakover Rd/Gilbert Rd #38,,11,down
+1379,4477,39 Latona Ave,Latona Ave/Gilbert Rd #39,,11,down
+1380,4478,40 Bell St,Bell St/Gilbert Rd #40,,11,down
+1381,4479,41 Bruce St,Bruce St/Gilbert Rd #41,,11,down
+1382,4480,42 Cramer St,Cramer St/Gilbert Rd #42,,11,down
+1383,4481,43 Murray Rd,Murray Rd/Gilbert Rd #43,,11,down
+1384,4482,44 Cooper St,Cooper St/Gilbert Rd #44,,11,down
+1385,4483,45 Jacka St,Jacka St/Gilbert Rd #45,,11,down
+1387,4484,47 Regent St & Gilbert Rd,West Preston/Gilbert Rd #47,yes,11,"down, up"
+1393,4125,126 City Rd,City Rd/Clarendon St #126,,12,up
+1394,4124,127 York St,York St/Clarendon St #127,,12,up
+1395,4039,128 Dorcas St,Dorcas St/Clarendon St #128,,12,up
+1396,4084,129 Park St,Park St/Clarendon St #129,,12,up
+1397,4127,130 Clarendon St,Clarendon St/Albert Rd #130,,12,up
+1398,4128,131 Melbourne Sports & Aquatic Centre,Melbourne Sports & Aquatic Centre/Albert Rd #131,,12,up
+1399,4129,132 Kerferd Rd,Kerferd Rd/Canterbury Rd #132,,12,up
+1400,4130,133 Canterbury Rd,Canterbury Rd/Mills St #133,,12,up
+1401,4131,134 Carter St,Carter St/Mills St #134,,12,up
+1402,4132,135 Richardson St,Richardson St/Mills St #135,,12,up
+1403,4133,136 Mills St,Mills St/Danks St #136,,12,up
+1404,4134,137 Harold St,Harold St/Danks St #137,,12,up
+1405,4140,138 Armstrong St,Armstrong St/Danks St #138,,12,up
+1406,4139,139 Langridge St,Langridge St/Patterson St #139,,12,up
+1407,4138,140 Fraser St,Fraser St/Park St #140,,12,up
+1408,4137,141 Cowderoy St & Park St,Deakin St/Park St #141,yes,12,up
+1409,4136,142 Mary St,Mary St/Park St #142,,12,up
+1410,4135,143 Fitzroy St & Park St,Fitzroy St/Park St #143,yes,12,"down, up"
+1412,17334,12 Morrah St,Morrah St/Royal Pde #12,,19,down
+1413,17333,13 Gatehouse St,Gatehouse St/Royal Pde #13,,19,down
+1414,17332,14 Cemetery Rd West,Cemetery Road West/Royal Pde #14,,19,down
+1415,17331,15 Leonard St,Leonard St/Royal Pde #15,,19,down
+1416,17330,16 Walker St,Walker St/Royal Pde #16,,19,down
+1417,17329,17 Ievers St,Ievers St/Royal Pde #17,,19,down
+1419,17327,19 Brunswick Rd,Brunswick Rd/Sydney Rd #19,,19,down
+1420,21962,20 Barkly Square,Barkly Square/Sydney Rd #20,,19,down
+1421,17325,21 Dawson St & Sydney Rd,Glenlyon Rd/Sydney Rd #21,yes,19,down
+1422,17324,22 Albert St,Albert St/Sydney Rd #22,,19,down
+1423,17323,23 Victoria St,Victoria St/Sydney Rd #23,,19,down
+1424,17322,24 Blyth St,Blyth St/Sydney Rd #24,,19,down
+1425,17321,25 Stewart St,Stewart St/Sydney Rd #25,,19,down
+1426,17320,26 Albion St,Albion St/Sydney Rd #26,,19,down
+1427,17319,27 Brunswick Tram Depot,Brunswick Tram Depot/Sydney Rd #27,,19,down
+1428,17318,28 Moreland Rd,Moreland Rd/Sydney Rd #28,,19,down
+1429,17317,29 Moore St,Moore St/Sydney Rd #29,,19,down
+1430,17316,30 The Avenue,The Avenue/Sydney Rd #30,,19,down
+1431,17315,31 Reynard St,Reynard St/Sydney Rd #31,,19,down
+1432,17314,32 Harding St,Harding St/Sydney Rd #32,,19,down
+1433,17313,33 Victoria St,Victoria St/Sydney Rd #33,,19,down
+1434,17312,34 Bell St,Bell St/Sydney Rd #34,,19,down
+1435,17311,35 Pentridge Bvd & Sydney Rd,Pentridge Bvd/Sydney Rd #35,,19,down
+1436,17310,36 Rogers St,Rogers St/Sydney Rd #36,,19,down
+1437,17309,37 Gaffney St,Gaffney St/Sydney Rd #37,,19,down
+1438,17308,38 Carr St,Carr St/Sydney Rd #38,,19,down
+1439,17307,39 Mercy College,Mercy College/Sydney Rd #39,,19,down
+1440,17306,40 Bakers Rd & Sydney Rd,North Coburg Terminus/Sydney Rd #40,yes,19,"down, up"
+1441,22110,131 St Kilda Rd,St Kilda Rd/Fitzroy St #131,,16,up
+1442,22112,132 Princes St,Princes St/Fitzroy St #132,,16,up
+1444,19136,32 Havelock St,Havelock St/Carlisle St #32,,16,up
+1445,19135,33 Barkly St,Barkly St/Carlisle St #33,,16,up
+1446,19119,34 Mitchell St,Greeves St/Carlisle St #34,yes,16,up
+1448,20523,48 Hawthorn Rd,Hawthorn Rd/Dandenong Rd #48,,"16, 5",up
+1452,20525,52 Dandenong Rd,Dandenong Rd/Glenferrie Rd #52,,"16, 5",up
+1453,20527,53 Malvern Station,Malvern Station/Glenferrie Rd #53,,"16, 5",up
+1454,20529,54 Wattletree Rd & Glenferrie Rd,Wattletree Rd/Glenferrie Rd #54,,"16, 5",up
+1455,20531,55 Edsall St,Edsall St/Glenferrie Rd #55,,"16, 5",up
+1456,20533,56 Malvern Tram Depot,Malvern Tram Depot/Glenferrie Rd #56,,16,up
+1457,20535,57 High St,High St/Glenferrie Rd #57,,16,up
+1458,20537,58 Bell St,Bell St/Glenferrie Rd #58,,16,up
+1459,20539,59 Malvern Rd,Malvern Rd/Glenferrie Rd #59,,16,up
+1460,20541,60 Stonnington Pl,Stonnington Pl/Glenferrie Rd #60,,16,up
+1461,20543,61 Moorakyne Ave,Moorakyne Ave/Glenferrie Rd #61,,16,up
+1462,20545,62 Mayfield Ave,Mayfield Ave/Glenferrie Rd #62,,16,up
+1463,20547,63 Toorak Rd,Toorak Rd/Glenferrie Rd #63,,16,up
+1464,20549,64 Mernda Rd,Mernda Rd/Glenferrie Rd #64,,16,up
+1465,20551,65 Kooyong Station,Kooyong Station/Glenferrie Rd #65,,16,up
+1466,20553,66 Kooyong Tennis Centre & Glenferrie Rd,Kooyong Tennis Centre/Glenferrie Rd #66,,16,up
+1467,20555,67 Gardiner Rd,Gardiner Rd/Glenferrie Rd #67,,16,up
+1468,20557,68 Callantina Rd,Callantina Rd/Glenferrie Rd #68,,16,up
+1469,20559,69 South St,South St/Glenferrie Rd #69,,16,up
+1470,20561,70 Riversdale Rd,Riversdale Rd/Glenferrie Rd #70,,16,up
+1471,20563,71 Urquhart St,Urquhart St/Glenferrie Rd #71,,16,up
+1472,20565,72 Manningtree Rd & Glenferrie Rd,Manningtree Rd/Glenferrie Rd #72,,16,up
+1473,20567,73 Burwood Rd,Burwood Rd/Glenferrie Rd #73,,16,up
+1474,46882,74 Glenferrie Station,Glenferrie Station/Glenferrie Rd #74,,16,up
+1475,20571,75 Liddiard St,Liddiard St/Glenferrie Rd #75,,16,up
+1476,20573,76 Johnson St,Johnson St/Glenferrie Rd #76,,16,up
+1477,20589,77 Barkers Rd,Barkers Rd/Glenferrie Rd #77,,16,up
+1478,20591,78 Fitzwilliam St,Fitzwilliam St/Glenferrie Rd #78,,16,up
+1479,20593,79 Wellington St,Wellington St/Glenferrie Rd #79,,16,up
+1480,20595,80 Cotham Rd,Cotham Rd/Glenferrie Rd #80,yes,16,"down, up"
+1513,6059,12 Moor St,Moor St/Nicholson St #12,,96,down
+1515,6061,13 Johnston St,Johnston St/Nicholson St #13,,96,down
+1516,6062,14 Rose St,Rose St/Nicholson St #14,,96,down
+1517,6063,15 Alexandra Pde,Alexandra Pde/Nicholson St #15,,96,down
+1518,6064,16 Freeman St,Freeman St/Nicholson St #16,,96,down
+1520,6066,17 Reid St,Reid St/Nicholson St #17,,96,down
+1521,6067,18 Scotchmer St,Scotchmer St/Nicholson St #18,,96,down
+1522,6068,19 Brunswick Rd,Holden St/Nicholson St #19,yes,96,down
+1523,6069,20 Miller St,Miller St/Nicholson St #20,,96,down
+1524,6070,21 Glenlyon Rd,Glenlyon Rd/Nicholson St #21,,96,down
+1525,6071,22 Albert St,Albert St/Nicholson St #22,,96,down
+1527,6147,23 Blyth St,Blyth St/Nicholson St #23,yes,96,"down, up"
+1531,20495,126 City Rd,City Rd/Light Rail #126,,96,up
+1532,20497,127 South Melbourne,South Melbourne Station/Light Rail #127,,96,up
+1533,20499,128 Albert Park,Albert Park Station/Light Rail #128,,96,up
+1534,20501,129 Melbourne Sports and Aquatic Centre,Melbourne Sports and Aquatic Centre/Light Rail #129,,96,up
+1535,20503,130 Middle Park,Middle Park/Light Rail #130,,96,up
+1536,20505,131 Fraser St,Fraser St/Light Rail #131,,96,up
+1537,20507,132 St Kilda Station,St Kilda Station/Fitzroy St #132,,96,up
+1538,20509,133 Canterbury Rd,Canterbury Rd/Fitzroy St #133,,"16, 96",up
+1539,20511,134 Park St,Park St/Fitzroy St #134,,"16, 96",up
+1540,20512,135 Jacka Blvd,Catani Gardens/Fitzroy St #135,yes,"16, 96",up
+1541,20514,136 The Esplanade,Alfred Square/The Esplanade #136,,"16, 96",up
+1543,20518,138 Luna Park,Luna Park/The Esplanade #138,,"16, 96",up
+1544,20520,139 Acland St,Acland St #139,,96,up
+1551,19362,133 Moreland Station,Moreland Station/Cameron St #133,,"19, 6",down
+1553,19360,131 De Carle St,De Carle St/Moreland Rd #131,,6,down
+1554,19359,130 Barrow St,Barrow St/Moreland Rd #130,,6,down
+1555,19357,129 Moreland Rd,Moreland Rd/Nicholson St #129,,1,down
+1561,52112,123 Fawkner Park,Fawkner Park/Toorak Rd #123,,58,up
+1562,18699,124 Walsh St,Walsh St/Toorak Rd #124,,58,up
+1563,18700,125 Punt Rd,Punt Rd/Toorak Rd #125,,58,up
+1565,18703,127 South Yarra Station,South Yarra Station/Toorak Rd #127,,58,up
+1566,18704,128 Chapel St,Chapel St/Toorak Rd #128,,58,up
+1567,18705,129 Tivoli Rd & Toorak Rd,Tivoli Rd/Toorak Rd #129,,58,up
+1568,18706,130 Hawksburn Rd & Toorak Rd,Hawksburn Rd/Toorak Rd #130,,58,up
+1569,18707,131 Williams Rd,Williams Rd/Toorak Rd #131,,58,up
+1570,18708,132 Toorak Village,Toorak Village/Toorak Rd #132,,58,up
+1571,18709,133 Grange Rd,Grange Rd/Toorak Rd #133,,58,up
+1572,18781,134 Orrong Rd,Orrong Rd/Toorak Rd #134,,58,up
+1573,18782,135 Woorigoleen Rd,Woorigoleen Rd/Toorak Rd #135,,58,up
+1574,18783,136 Irving Rd,Irving Rd/Toorak Rd #136,,58,up
+1575,18784,137 Kooyong Rd,Kooyong Rd/Toorak Rd #137,,58,up
+1576,18785,138 Moonga Rd,Moonga Rd/Toorak Rd #138,,58,up
+1577,18786,139 Glenferrie Rd,Glenbervie Rd/Toorak Rd #139,yes,58,up
+1626,19133,26 Alfred Hospital,Alfred Hospital/Commercial Rd #26,,72,up
+1627,19132,27 Punt Rd,Punt Rd/Commercial Rd #27,,72,up
+1628,19131,28 Braille Library,Braille Library/Commercial Rd #28,,72,up
+1629,19130,29 Porter St,Porter St/Commercial Rd #29,,72,up
+1630,19129,30 Prahran Market,Prahran Market/Commercial Rd #30,,72,up
+1631,19128,31 Chapel St,Chapel St/Malvern Rd #31,,72,up
+1632,19127,32 Bendigo St,Bendigo St/Malvern Rd #32,,72,up
+1633,19126,33 Francis St & Malvern Rd,Hobson St/Malvern Rd #33,yes,72,up
+1634,19125,34 Williams Rd,Williams Rd/Malvern Rd #34,,72,up
+1635,19124,35 Lorne Rd,Lorne Rd/Malvern Rd #35,,72,up
+1636,19123,36 A'Beckett St & Malvern Rd,Canterbury Rd/Malvern Rd #36,yes,72,up
+1637,19069,37 Toorak Station,Toorak Station/Malvern Rd #37,,72,up
+1638,19068,38 Clendon Rd,Clendon Rd/Malvern Rd #38,,72,up
+1639,19067,39 Densham Rd,Densham Rd/Malvern Rd #39,,72,up
+1640,19066,40 Kooyong Rd,Kooyong Rd/Malvern Rd #40,,72,up
+1641,19065,41 Murray St,Murray St/Malvern Rd #41,,72,up
+1642,19064,42 Lauriston Girls School,Lauriston Girls School/Malvern Rd #42,,72,up
+1643,19063,43 Glenferrie Rd,Glenferrie Rd/Malvern Rd #43,,72,up
+1644,19062,44 Plant St,Plant St/Malvern Rd #44,,72,up
+1645,19061,45 Elizabeth St,Elizabeth St/Malvern Rd #45,,72,up
+1646,19060,46 Shaftesbury Ave,Shaftesbury Ave/Malvern Rd #46,,72,up
+1647,19059,47 Tooronga Rd,Tooronga Rd/Malvern Rd #47,,72,up
+1648,19058,48 Edgar St,Edgar St/Malvern Rd #48,,72,up
+1649,19057,49 Belmont Ave North,Belmont Ave/Malvern Rd #49,,72,up
+1650,19056,50 Burke Rd & Malvern Rd,Glenarm Rd/Malvern Rd #50,yes,72,up
+1652,19053,52 MacDonald St,Bickleigh St/Burke Rd #52,,72,up
+1654,19051,54 Toorak Rd,Toorak Rd/Burke Rd #54,,72,up
+1655,19050,55 Middle Rd,Middle Rd/Burke Rd #55,,72,up
+1656,19049,56 Anderson Rd,Anderson Rd/Burke Rd #56,,72,up
+1657,19048,57 Pine Ave,Pine Ave/Burke Rd #57,,72,up
+1658,19047,58 Currajong Ave,Currajong Ave/Burke Rd #58,,72,up
+1659,19046,59 Seymour Gr,Seymour Gr/Burke Rd #59,,72,up
+1661,19044,61 Riversdale Rd & Burke Rd,Camberwell Junction/Burke Rd #61,yes,72,up
+1663,19043,63 Prospect Hill Rd,Prospect Hill Rd/Burke Rd #63,,72,up
+1664,19042,64 Camberwell Station,Camberwell Station/Burke Rd #64,,72,up
+1665,19041,65 Victoria Rd,Victoria Rd/Burke Rd #65,,72,up
+1666,19040,66 Canterbury Rd,Canterbury Rd/Burke Rd #66,,72,up
+1667,19039,67 Camberwell Girls Grammar,Camberwell Girls Grammar/Burke Rd #67,,72,up
+1668,19038,68 Mont Albert Rd,Mont Albert Rd/Burke Rd #68,,72,up
+1669,19037,69 Peverill St,Peverill St/Burke Rd #69,,72,up
+1670,19036,70 Cotham Rd,Cotham Rd/Burke Rd #70,yes,72,"down, up"
+1671,19054,51 Gardiner Station & Burke Rd,Gardiner Station/Burke Rd #51,,72,up
+1707,18184,125 Clarendon St Junction,Clarendon St Junction/Normanby Rd #125,,"109, 12, 96",up
+1708,19369,125A Southbank Tram Depot,Southbank Tram Depot/Light Rail #125A,,"109, 12",up
+1709,19370,126 Montague St,Montague St/Light Rail #126,,109,up
+1710,19371,127 North Port,North Port Station/Light Rail #127,,109,up
+1711,19372,128 Graham St & Station St,Graham St/Light Rail #128,,109,up
+1712,19725,129 Beacon Cove,Beacon Cove/Light Rail #129,yes,109,"down, up"
+1713,19726,13 Lansdowne St,Lansdowne St/Victoria Pde #13,,"109, 12",down
+1715,19728,15 Smith St,Smith St/Victoria Pde #15,,"109, 12",down
+1716,19729,16 Wellington St,Wellington St/Victoria Pde #16,,"109, 12",down
+1718,19731,18 Hoddle St,Hoddle St/Victoria Pde #18,,"109, 12",down
+1719,19732,19 North Richmond Station,North Richmond Station/Victoria St #19,,"109, 12",down
+1720,19733,20 Lennox St,Lennox St/Victoria St #20,,"109, 12",down
+1721,21966,21 Church St,Church St/Victoria St #21,,"109, 12",down
+1722,19735,22 Mckay St,McKay St/Victoria St #22,,"109, 12",down
+1723,19736,23 Leslie St,Leslie St/Victoria St #23,,"109, 12",down
+1724,19737,24 Victoria Gardens,Victoria Gardens/Victoria St #24,,"109, 12",down
+1725,19738,25 River Blvd,River Bvd/Victoria St #25,,109,down
+1727,19740,27 Findon Cres,Findon St/Barkers Rd #27,,109,down
+1729,19742,29 Barkers Rd,Barkers Rd/High St #29,,"109, 48",down
+1731,19744,31 Stevenson St,Stevenson St/High St #31,,"109, 48",down
+1732,19745,32 Kew Junction,Kew Junction/High St #32,,"109, 48",down
+1733,18584,33 Cotham Rd,Kew Shopping Centre/High St #33,yes,48,down
+1734,19746,34 High St & Cotham Rd,High St/Cotham Rd #34,,109,down
+1735,19747,35 Charles St,Charles St/Cotham Rd #35,,109,down
+1736,19748,36 Glenferrie Rd,Glenferrie Rd/Cotham Rd #36,,109,down
+1737,19749,37 Belmont Ave,Belmont Ave/Cotham Rd #37,,109,down
+1738,19750,38 Marshall Ave,Marshall Ave/Cotham Rd #38,,109,down
+1739,19751,39 Thomas St,Thomas St/Cotham Rd #39,,109,down
+1740,19752,40 St George's Hospital,St George's Hospital/Cotham Rd #40,,109,down
+1741,19753,41 Kew Traffic School,Kew Traffic School/Cotham Rd #41,,109,down
+1742,19778,42 Burke Rd,Burke Rd/Whitehorse Rd #42,,109,down
+1743,18710,43 Deepdene Shopping Centre,Deepdene Shopping Centre/Whitehorse Rd #43,,109,down
+1744,18732,44 Deepdene Park,Deepdene Park/Whitehorse Rd #44,,109,down
+1745,18733,45 Hardwicke St,Hardwicke St/Whitehorse Rd #45,,109,down
+1746,18734,46 Balwyn Cinema,Balwyn Cinema/Whitehorse Rd #46,,109,down
+1747,18735,47 Balwyn Rd,Balwyn Rd/Whitehorse Rd #47,,109,down
+1748,18736,48 Balwyn Shopping Centre,Balwyn Shopping Centre/Whitehorse Rd #48,,109,down
+1749,18737,49 Northcote Ave,Northcote Ave/Whitehorse Rd #49,,109,down
+1750,18479,50 Wharton St,Wharton St/Whitehorse Rd #50,,109,down
+1751,18738,51 Narrak Rd & Whitehorse Rd,Narrak Rd/Whitehorse Rd #51,,109,down
+1753,19786,53 Union Rd,Union Rd/Whitehorse Rd #53,,109,down
+1754,19785,54 Inglisby Rd,Inglisby Rd/Whitehorse Rd #54,,109,down
+1755,19784,55 Hood St,Hood St/Whitehorse Rd #55,,109,down
+1756,19783,56 Elgar Rd,Elgar Rd/Whitehorse Rd #56,,109,down
+1757,19782,57 Nelson Rd,Nelson Rd/Whitehorse Rd #57,,109,down
+1758,19781,58 Box Hill Central,Box Hill Central/Whitehorse Rd #58,,109,down
+1761,19278,8 Richmond Station,Richmond Station/Swan St #8,,70,down
+1762,19279,9 Lennox St,Lennox St/Swan St #9,,70,down
+1763,19280,10 Swan St Shopping Centre,Swan Street Shopping Centre/Swan St #10,,70,down
+1764,19281,11 East Richmond Station,East Richmond Station/Swan St #11,,70,down
+1765,19282,12 Coppin St,Coppin St/Swan St #12,,70,down
+1766,19283,13 Edinburgh St,Edinburgh St/Swan St #13,,70,down
+1767,19294,14 Burnley Station & Swan St,Burnley St/Swan St #14,,70,down
+1768,19295,15 Stawell St,Stawell St/Swan St #15,,70,down
+1769,19296,16 Park Gr,Park Gr/Swan St #16,,70,down
+1770,19297,17 Madden Gr,Madden Gr/Swan St #17,,70,down
+1771,19298,18 Yarra Blvd,Yarra Bvd/Swan St #18,,70,down
+1772,19760,40 Camberwell Junction,Camberwell Junction/Riversdale Rd #40,,70,down
+1774,19761,42 Fermanagh St,Fermanagh Rd/Riversdale Rd #42,,70,down
+1775,19762,43 Trafalgar Rd,Trafalgar Rd/Riversdale Rd #43,,70,down
+1776,19763,44 Derby St,Derby St/Riversdale Rd #44,,70,down
+1778,19764,46 Riversdale Station,Riversdale Station/Riversdale Rd #46,,70,down
+1779,19765,47 Willow Gr,Willow Gr/Riversdale Rd #47,,70,down
+1780,19766,48 Cooloongatta Rd,Cooloongatta Rd/Riversdale Rd #48,,70,down
+1781,19767,49 Glyndon Rd,Glyndon Rd/Riversdale Rd #49,,70,down
+1782,19768,50 Wattle Valley Rd,Wattle Valley Rd/Riversdale Rd #50,,70,down
+1783,19769,51 Highfield Rd,Highfield Rd/Riversdale Rd #51,,70,down
+1784,19770,52 Lockhart St,Lockhart St/Riversdale Rd #52,,70,down
+1785,19771,53 Essex Rd,Essex Rd/Riversdale Rd #53,,70,down
+1786,19772,54 Through Rd,Through Rd/Riversdale Rd #54,,70,down
+1787,19773,55 Union Rd,Union Rd/Riversdale Rd #55,,70,down
+1788,19774,56 Warrigal Rd,Warrigal Rd/Riversdale Rd #56,,70,down
+1789,19775,57 Glendale St,Glendale St/Riversdale Rd #57,,70,down
+1790,19776,58 Wattle Park,Wattle Park/Riversdale Rd #58,,70,down
+1791,19777,59 Alandale St,Alandale St/Riversdale Rd #59,,70,down
+1792,19779,60 Ferndale St,Ferndale St/Riversdale Rd #60,,70,down
+1793,19421,61 Elgar Rd,Elgar Rd/Riversdale Rd #61,yes,70,"down, up"
+1813,6132,13 Brunswick St,Brunswick St/Gertrude St #13,,86,down
+1814,6131,14 Napier St,Napier St/Gertrude St #14,,86,down
+1815,6130,15 Gertrude St,Gertrude St/Smith St #15,,86,down
+1816,6129,16 Peel St,Peel St/Smith St #16,,86,down
+1817,6128,17 Charles St,Charles St/Smith St #17,,86,down
+1818,6127,18 Hodgson St,Hodgson St/Smith St #18,,86,down
+1819,6126,19 Johnston St,Johnston St/Smith St #19,,86,down
+1820,6125,20 Keele St,Keele St/Smith St #20,,86,down
+1821,6124,21 Alexandra Pde,Alexandra Pde/Smith St #21,,86,down
+1822,6123,22 Smith St,Smith St/Queens Pde #22,,86,down
+1823,6122,23 Wellington St,Wellington St/Queens Pde #23,,86,down
+1824,6121,24 Gold St,Gold St/Queens Pde #24,,86,down
+1825,6120,25 Clifton Hill Interchange,Clifton Hill Interchange/Queens Pde #25,,86,down
+1826,6119,26 Walker St,Walker St/High St #26,,86,down
+1827,6118,27 Westgarth St,Westgarth St/High St #27,,86,down
+1830,6115,30 Clarke St,Clarke St/High St #30,,86,down
+1831,6114,31 Northcote Town Hall,Northcote Town Hall/High St #31,,86,down
+1832,6113,32 Mitchell St,Mitchell St/High St #32,,86,down
+1833,6112,33 Separation St,Separation St/High St #33,,86,down
+1834,6111,34 McCutcheon St,McCutcheon St/High St #34,,86,down
+1835,6110,35 Dennis St,Dennis St/High St #35,,86,down
+1836,6109,36 Darebin Rd,Darebin Rd/High St #36,,86,down
+1837,6108,37 Woolton Ave & High St,Woolton Ave/High St #37,,86,down
+1838,6107,38 Clarendon St,Clarendon St/High St #38,,86,down
+1839,6106,39 Gooch St,Gooch St/High St #39,,86,down
+1840,6105,40 Mansfield St,Mansfield St/High St #40,,86,down
+1841,6104,41 Collins St,Collins St/High St #41,,86,down
+1842,6103,42 Dundas St,Dundas St/Plenty Rd #42,,86,down
+1843,4512,43 Raglan St,Raglan St/Plenty Rd #43,,86,down
+1844,4511,44 Osborne Gr,Osborne Gr/Plenty Rd #44,,86,down
+1845,4510,45 Bell St,Bell St/Plenty Rd #45,,86,down
+1847,4508,47 David St,David St/Plenty Rd #47,,86,down
+1848,4507,48 Gower St,Gower St/Plenty Rd #48,,86,down
+1849,4506,49 Murray Rd,Murray Rd/Plenty Rd #49,,86,down
+1850,4505,50 Sylvester Gr & Plenty Rd,Sylvester Gr/Plenty Rd #50,,86,down
+1851,4504,51 Wood St,Wood St/Plenty Rd #51,,86,down
+1852,4503,52 Tyler St,Tyler St/Plenty Rd #52,,86,down
+1853,4502,53 Ethel Gr & Plenty Rd,Ethel Gr/Plenty Rd #53,,86,down
+1854,4501,54 Wilkinson St & Plenty Rd,Wilkinson St/Plenty Rd #54,,86,down
+1855,4500,55 Albert St,Albert St/Plenty Rd #55,,86,down
+1856,4499,56 Loddon Ave & Plenty Rd,Loddon Ave/Plenty Rd #56,,86,down
+1857,4498,57 Reservoir High School,Reservoir High School/Plenty Rd #57,,86,down
+1858,4497,58 Browning St,Browning St/Plenty Rd #58,,86,down
+1859,4496,59 Preston Cemetery,Preston Cemetery/Plenty Rd #59,,86,down
+1860,4495,60 La Trobe University,La Trobe University/Plenty Rd #60,,86,down
+1861,4494,61 Bundoora Park,Bundoora Park/Plenty Rd #61,,86,down
+1862,4493,62 Bundoora MFB,Bundoora MFB/Plenty Rd #62,,86,down
+1863,4492,63 Greenwood Dr,Greenwood Dr/Plenty Rd #63,,86,down
+1864,4491,64 Mount Cooper Dr & Plenty Rd,Mount Cooper Dr/Plenty Rd #64,,86,down
+1865,4490,65 Grimshaw St,Grimshaw St/Plenty Rd #65,,86,down
+1866,4489,66 Settlement Rd,Settlement Rd/Plenty Rd #66,,86,down
+1867,4488,67 Bundoora Square Shopping Centre,Bundoora Square SC/Plenty Rd #67,,86,down
+1868,4487,68 Greenhills Rd,Greenhills Rd/Plenty Rd #68,,86,down
+1869,4486,69 Taunton Dr,Taunton Dr/Plenty Rd #69,,86,down
+1870,4485,70 Janefield Dr & Plenty Rd,Janefield Dr/Plenty Rd #70,,86,down
+1871,46877,71 McKimmies Rd & Plenty Rd,McKimmies Rd/Plenty Rd #71,,86,down
+1876,18589,24 Hill St,Hill St/Church St #24,,48,down
+1877,18588,25 Brook St,Brook St/Church St #25,,48,down
+1879,18583,34 Union St,Union St/High St #34,,48,down
+1880,18582,35 Charles St,Charles St/High St #35,,48,down
+1881,18581,36 Park Hill Rd,Park Hill Rd/High St #36,,48,down
+1882,18580,37 Kew Cemetery,Kew Cemetery/High St #37,,48,down
+1883,18579,38 Victoria Park,Victoria Park/High St #38,,48,down
+1884,18578,39 Harp Rd,Harp Rd/High St #39,,48,down
+1885,18577,40 Harp Village,Harp Village/High St #40,,48,down
+1886,18576,41 Station St,Station St/High St #41,,48,down
+1887,18575,42 Woodlands Ave,Woodlands Ave/High St #42,,48,down
+1888,18574,43 Kew High School,Kew High School/High St #43,,48,down
+1889,20895,44 Burke Rd,Burke Rd/Doncaster Rd #44,,48,down
+1891,18571,46 Wattle Ave,Wattle Ave/Doncaster Rd #46,,48,down
+1892,18570,47 North Balwyn Shopping Centre,North Balwyn Shopping Centre/Doncaster Rd #47,,48,down
+1893,18569,48 Osburn Ave,Osburn Ave/Doncaster Rd #48,,48,down
+1894,18568,49 Buchanan Ave,Buchanan Ave/Doncaster Rd #49,,48,down
+1895,18567,50 Dight Ave,Dight Ave/Doncaster Rd #50,,48,down
+1896,18566,51 Balwyn Rd,Balwyn Rd/Doncaster Rd #51,yes,48,"down, up"
+1915,19734,15 Epworth Hospital,Epworth Hospital/Bridge Rd #15,,"48, 75",down
+1917,19719,17 Waltham St,Waltham St/Bridge Rd #17,,"48, 75",down
+1918,19718,18 Church St,Church St/Bridge Rd #18,,"48, 75",down
+1919,19717,19 Richmond Town Hall,Richmond Town Hall/Bridge Rd #19,,"48, 75",down
+1920,19716,20 Coppin St,Coppin St/Bridge Rd #20,,"48, 75",down
+1921,19715,21 Burnley St,Burnley St/Bridge Rd #21,,"48, 75",down
+1922,19714,22 Westbank Tce,Yarra Bvd/Bridge Rd #22,yes,"48, 75",down
+1923,22561,23 Hawthorn Bridge,Hawthorn Bridge/Bridge Rd #23,,"48, 75",down
+1925,20779,25 Yarra St,St James Park/Burwood Rd #25,yes,75,down
+1926,20780,26 Hawthorn Station,Hawthorn Railway Station/Burwood Rd #26,,75,down
+1927,20782,27 Burwood Rd,Burwood Rd/Power St #27,,75,down
+1928,20785,28 Wattle Rd,Wattle Rd/Power St #28,,75,down
+1929,19299,29 Riversdale Junction,Riversdale Junction/Riversdale Rd #29,,"70, 75",down
+1930,19300,30 Through St,Through St/Riversdale Rd #30,,"70, 75",down
+1931,19301,31 Fordholm Rd,Fordholm Rd/Riversdale Rd #31,,"70, 75",down
+1932,19302,32 Glenferrie Rd,Glenferrie Rd/Riversdale Rd #32,,"70, 75",down
+1933,19303,33 Berkeley St,Berkeley St/Riversdale Rd #33,,"70, 75",down
+1934,19754,34 Kooyongkoot Rd,Kooyongkoot Rd/Riversdale Rd #34,,"70, 75",down
+1935,19755,35 Robinson Rd,Robinson Rd/Riversdale Rd #35,,"70, 75",down
+1936,19756,36 Auburn Rd,Auburn Rd/Riversdale Rd #36,,"70, 75",down
+1937,19757,37 Tooronga Rd,Tooronga Rd/Riversdale Rd #37,,"70, 75",down
+1938,19758,38 Hastings Rd,Hastings Rd/Riversdale Rd #38,,"70, 75",down
+1939,19759,39 Camberwell Tram Depot,Camberwell Tram Depot/Riversdale Rd #39,,"70, 75",down
+1940,21964,40 Camberwell Junction,Camberwell Junction/Camberwell Rd #40,,75,down
+1942,21063,42 Camberwell Primary School,Camberwell Primary School/Camberwell Rd #42,,75,down
+1943,21065,43 Camberwell Civic Centre,Camberwell Civic Centre/Camberwell Rd #43,,75,down
+1944,21067,44 Trafalgar Rd,Trafalgar Rd/Camberwell Rd #44,,75,down
+1945,21069,45 Bowen St,Bowen St/Camberwell Rd #45,,75,down
+1946,21071,46 Acheron Ave,Acheron Ave/Camberwell Rd #46,,75,down
+1947,21073,47 Orange Gr,Orange Gr/Camberwell Rd #47,,75,down
+1948,21075,48 Glen Iris Rd,Glen Iris Rd/Camberwell Rd #48,,75,down
+1949,21077,49 Wilson Gve,Wilson Gr/Camberwell Rd #49,,75,down
+1950,21079,50 Smith Rd,Smith Rd/Camberwell Rd #50,,75,down
+1952,21082,52 Summerhill Rd,Summerhill Rd/Toorak Rd #52,,75,down
+1953,21084,53 Lithgow St,Lithgow St/Toorak Rd #53,,75,down
+1954,21086,54 Grandview Ave,Grandview Ave/Toorak Rd #54,,75,down
+1955,21088,55 Beryl St,Beryl St/Toorak Rd #55,,75,down
+1956,21090,56 Alfred Rd,Alfred Rd/Toorak Rd #56,,75,down
+1957,21092,57 Queens Pde,Queens Pde/Toorak Rd #57,,75,down
+1958,21094,58 Warrigal Rd,Warrigal Rd/Burwood Hwy #58,,75,down
+1959,21096,59 Gilmour St,Gilmour St/Burwood Hwy #59,,75,down
+1960,21098,60 Millicent St,Millicent St/Burwood Hwy #60,,75,down
+1961,21100,61 Presbyterian Ladies College,Presbyterian Ladies College/Burwood Hwy #61,,75,down
+1962,21102,62 Elgar Rd,Elgar Rd/Burwood Hwy #62,,75,down
+1963,21104,63 Deakin University,Deakin University/Burwood Hwy #63,,75,down
+1964,21105,64 Station St,Station St/Burwood Hwy #64,,75,down
+1965,21108,65 Starling St,Starling St/Burwood Hwy #65,,75,down
+1966,21109,66 Middleborough Rd,Middleborough Rd/Burwood Hwy #66,,75,down
+1967,21112,67 Old Burwood Rd,Old Burwood Rd/Burwood Hwy #67,,75,down
+1968,21114,68 Benwerrin Reserve,Benwerrin Reserve/Burwood Hwy #68,,75,down
+1969,21116,69 Highview Gr,Highview Gr/Burwood Hwy #69,,75,down
+1970,21117,70 Blackburn Rd,Blackburn Rd/Burwood Hwy #70,,75,down
+1971,21119,71 Sevenoaks Rd,Sevenoaks Rd/Burwood Hwy #71,,75,down
+1972,21121,72 Lakeside Dr & Burwood Hwy,Lakeside Dr/Burwood Hwy #72,,75,down
+1973,21123,73 Springvale Rd,Springvale Rd/Burwood Hwy #73,,75,down
+1974,21126,74 Stanley Rd,Stanley Rd/Burwood Hwy #74,,75,down
+1975,21127,75 Vermont South,Vermont South Shopping Centre/Burwood Hwy #75,,75,down
+1976,46517,48 Hawthorn Rd,Hawthorn Rd/Dandenong Rd #48,,"5, 64",up
+2015,18491,48 Wests Road,Wests Rd/Raleigh Rd #48,,57,up
+2022,19528,22 Toorak Rd,Toorak Rd/St Kilda Rd #22,,"16, 3, 5, 6, 64, 67, 72",down
+2023,19539,23 Arthur St,Arthur St/St Kilda Rd #23,,"16, 3, 5, 6, 64, 67, 72",down
+2024,19560,24 Leopold St,Leopold St/St Kilda Rd #24,,"16, 3, 5, 6, 64, 67, 72",down
+2025,19561,25 Commercial Rd,Commercial Rd/St Kilda Rd #25,,"16, 3, 5, 6, 64, 67, 72",down
+2026,19562,26 Moubray St,Moubray St/St Kilda Rd #26,,"16, 3, 5, 6, 64, 67",down
+2027,19563,27 High St,High St/St Kilda Rd #27,,"16, 3, 5, 6, 64, 67",down
+2029,19565,29 Union St,Union St/St Kilda Rd #29,,"16, 3, 5, 64, 67",down
+2030,19566,30 St Kilda Junction,St Kilda Junction/St Kilda Rd #30,,"16, 3, 5, 64, 67",down
+2031,19705,31 Barkly St,Barkly St/St Kilda Rd #31,,"3, 67",down
+2032,19703,32 Alma Rd,Alma Rd/St Kilda Rd #32,,"3, 67",down
+2033,19701,33 Argyle St,Argyle St/St Kilda Rd #33,,"3, 67",down
+2034,19697,34 Inkerman St,Inkerman St/St Kilda Rd #34,,"3, 67",down
+2035,19690,35 Carlisle St,Carlisle St/St Kilda Rd #35,,"3, 67",down
+2036,18973,36 St Kilda Primary School,St Kilda Primary School/Brighton Rd #36,,67,down
+2037,18974,37 Chapel St,Chapel St/Brighton Rd #37,,67,down
+2038,18975,38 Brunning St,Brunning St/Brighton Rd #38,,67,down
+2039,18976,39 Glen Eira Rd,Glen Eira Rd/Brighton Rd #39,,67,down
+2040,18977,40 Scott St,Scott St/Brighton Rd #40,,67,down
+2041,18978,41 Coleridge St,Coleridge St/Brighton Rd #41,,67,down
+2042,18979,42 Hotham St,Hotham St/Brighton Rd #42,,67,down
+2043,18980,43 Brighton Rd,Brighton Rd/Glenhuntly Rd #43,,67,down
+2044,18981,44 Elsternwick Station,Elsternwick Station/Glenhuntly Rd #44,,67,down
+2045,18982,45 Elsternwick Shopping Centre,Elsternwick Shopping Centre/Glenhuntly Rd #45,,67,down
+2046,18983,46 Orrong Rd,Orrong Rd/Glenhuntly Rd #46,,67,down
+2047,18984,47 Shoobra Rd,Shoobra Rd/Glenhuntly Rd #47,,67,down
+2048,18985,48 Foster St,Parkside St/Glenhuntly Rd #48,yes,67,down
+2049,18986,49 Kooyong Rd,Kooyong Rd/Glenhuntly Rd #49,,67,down
+2050,18987,50 Royal Pde,Royal Pde/Glenhuntly Rd #50,,67,down
+2051,19070,51 Hawthorn Rd,Hawthorn Rd/Glenhuntly Rd #51,,67,down
+2052,19071,52 Jasmine St,Jasmine St/Glenhuntly Rd #52,,67,down
+2053,19072,53 Glenhuntly Tram Depot,Glenhuntly Tram Depot/Glenhuntly Rd #53,,67,down
+2054,19073,54 Bambra Rd,Bambra Rd/Glenhuntly Rd #54,,67,down
+2055,19074,55 Fallon St,Fallon St/Glenhuntly Rd #55,,67,down
+2056,19075,56 Kambrook Rd,Kambrook Rd/Glenhuntly Rd #56,,67,down
+2057,19076,57 Clarke Ave,Clarke Ave/Glenhuntly Rd #57,,67,down
+2058,19077,58 Booran Rd,Booran Rd/Glenhuntly Rd #58,,67,down
+2060,19078,60 Glenhuntly Shops,Glenhuntly Shops/Glenhuntly Rd #60,,67,down
+2061,19079,61 Glenhuntly Station,Glen Huntly Station/Glen Huntly Rd  #61,yes,67,down
+2062,19081,62 Grange Rd,Grange Rd/Glenhuntly Rd #62,,67,down
+2063,19082,63 Maroona Rd,Maroona Rd/Glenhuntly Rd #63,,67,down
+2064,19083,64 Mernda Ave,Mernda Ave/Glenhuntly Rd #64,,67,down
+2065,19084,65 Mimosa Rd,Mimosa Rd/Glenhuntly Rd #65,,67,down
+2066,19085,66 Truganini Rd,Truganini Rd/Glenhuntly Rd #66,,67,down
+2067,19086,67 Centre Rd,Centre Rd/Truganini Rd #67,,67,down
+2071,18620,36 St Kilda Town Hall,St Kilda Town Hall/Carlisle St #36,,"16, 3",down
+2072,18619,37 Chapel St,Chapel St/Carlisle St #37,,"16, 3",down
+2073,18632,38 Balaclava Station,Balaclava Station/Carlisle St #38,,"16, 3",down
+2074,18633,39 Orange Gr,Orange Gr/Carlisle St #39,,"16, 3",down
+2075,18634,40 Hotham St,Hotham St/Carlisle St #40,,"16, 3",down
+2076,18635,41 Empress Rd,Empress Rd/Balaclava Rd #41,,"16, 3",down
+2077,18636,42 Sidwell Ave,Sidwell Ave/Balaclava Rd #42,,"16, 3",down
+2078,18637,43 Orrong Rd,Orrong Rd/Balaclava Rd #43,,"16, 3",down
+2079,18638,44 Ontario St,Ontario St/Balaclava Rd #44,,"16, 3",down
+2080,18639,45 Kent Gr & Balaclava Rd,Kent Gr/Balaclava Rd #45,,"16, 3",down
+2081,18640,46 Kooyong Rd,Kooyong Rd/Balaclava Rd #46,,"16, 3",down
+2082,18641,47 Elmhurst Rd,Elmhurst Rd/Balaclava Rd #47,,"16, 3",down
+2083,18645,51 Hawthorn Rd,Hawthorn Rd/Balaclava Rd #51,,"16, 3",down
+2084,18646,52 Caulfield Park Bowling Club,Caulfield Park Bowling Club/Balaclava Rd #52,,3,down
+2085,18647,53 Caulfield Park,Caulfield Park/Balaclava Rd #53,,3,down
+2086,18648,54 Kambrook Rd,Kambrook Rd/Balaclava Rd #54,,3,down
+2087,18649,55 Normanby Rd,Normanby Rd/Balaclava Rd #55,,3,down
+2088,18650,56 Caulfield Racecourse,Caulfield Racecourse/Normanby Rd #56,,3,down
+2089,18651,57 Caulfield Station,Caulfield Station/Derby Rd #57,,3,down
+2090,18652,58 Dandenong Rd,Dandenong Rd/Derby Rd #58,,3,down
+2091,18653,59 Dandenong Rd,Dandenong Rd/Waverley Rd #59,,3,down
+2092,18654,60 Burke Rd,Burke Rd/Waverley Rd #60,,3,down
+2093,18655,61 Tennyson St,Tennyson St/Waverley Rd #61,,3,down
+2094,18656,62 The Avenue,The Avenue/Waverley Rd #62,,3,down
+2095,18657,63 Oak Gr & Waverley Rd,Hughes St/Waverley Rd #63,yes,3,down
+2101,19035,31 Queens Way,Upton Rd/Queens Way #31,,"5, 64",down
+2102,19034,32 Chapel St,Chapel St/Dandenong Rd #32,,"5, 64",down
+2103,19033,33 Hornby St,Hornby St/Dandenong Rd #33,,"5, 64",down
+2104,19032,34 The Avenue,The Avenue/Dandenong Rd #34,,"5, 64",down
+2105,19031,35 Williams Rd,Williams Rd/Dandenong Rd #35,,"5, 64",down
+2106,19030,36 Closeburn Ave,Closeburn Ave/Dandenong Rd #36,,"5, 64",down
+2107,19029,37 Lansdowne Rd,Lansdowne Rd/Dandenong Rd #37,,"5, 64",down
+2108,19028,38 Orrong Rd,Orrong Rd/Dandenong Rd #38,,"5, 64",down
+2110,19027,40 Wattletree Rd,Wattletree Rd/Dandenong Rd #40,,"5, 64",down
+2112,19025,42 Kooyong Rd,Kooyong Rd/Dandenong Rd #42,,64,down
+2113,19024,43 Egerton Rd,Egerton Rd/Dandenong Rd #43,,64,down
+2114,19023,44 Bailey Ave,Bailey Ave/Dandenong Rd #44,,64,down
+2115,19019,48 Hawthorn Rd,Hawthorn Rd/Dandenong Rd #48,,64,down
+2116,19018,49 Arthur St,Arthur St/Hawthorn Rd #49,,"16, 64","down, up"
+2117,19017,50 Inkerman Rd,Inkerman Rd/Hawthorn Rd #50,,"16, 64","down, up"
+2118,19016,51 Balaclava Rd,Balaclava Rd/Hawthorn Rd #51,,"16, 64","down, up"
+2119,19015,52 Halstead St,Halstead St/Hawthorn Rd #52,,64,down
+2120,19014,53 Northcote Ave,Northcote Ave/Hawthorn Rd #53,,64,down
+2121,19013,54 Glen Eira Rd,Glen Eira Rd/Hawthorn Rd #54,,64,down
+2122,19012,55 Sylverly Gr,Sylverly Gr/Hawthorn Rd #55,,64,down
+2123,19011,56 Briggs St,Briggs St/Hawthorn Rd #56,,64,down
+2124,19010,57 Glenhuntly Rd,Glenhuntly Rd/Hawthorn Rd #57,,64,down
+2125,19009,58 Sycamore St,Sycamore St/Hawthorn Rd #58,,64,down
+2126,19008,59 Princes Park,Princes Park/Hawthorn Rd #59,,64,down
+2127,19007,60 Dover St,Dover St/Hawthorn Rd #60,,64,down
+2128,19006,61 Stone St,Stone St/Hawthorn Rd #61,,64,down
+2129,19005,62 Gardenvale Rd,Gardenvale Rd/Hawthorn Rd #62,,64,down
+2130,19004,63 North Rd,North Rd/Hawthorn Rd #63,,64,down
+2131,19003,64 Taylor St,Taylor St/Hawthorn Rd #64,,64,down
+2132,19002,65 Davey Ave,Davey Ave/Hawthorn Rd #65,,64,down
+2133,19001,66 Union St,Union St/Hawthorn Rd #66,,64,down
+2134,19000,67 Rogers Ave,Rogers Ave/Hawthorn Rd #67,,64,down
+2136,398,41 Armadale St,Armadale St/Wattletree Rd #41,,5,down
+2137,409,42 Kooyong Rd,Kooyong Rd/Wattletree Rd #42,,5,down
+2138,940,43 Egerton Rd,Egerton Rd/Wattletree Rd #43,,5,down
+2139,946,44 Duncraig Ave,Duncraig Ave/Wattletree Rd #44,,5,down
+2140,947,45 Glenferrie Rd,Glenferrie Rd/Wattletree Rd #45,,5,down
+2141,950,46 Nicholls St,Nicholls St/Wattletree Rd #46,,5,down
+2142,955,47 Cabrini Hospital,Cabrini Hospital/Wattletree Rd #47,,5,down
+2143,968,48 Dixon St,Dixon St/Wattletree Rd #48,,5,down
+2144,980,49 Tooronga Rd,Tooronga Rd/Wattletree Rd #49,,5,down
+2145,1185,50 Vincent St,Vincent St/Wattletree Rd #50,,5,down
+2146,1291,51 Erica Ave,Erica Ave/Wattletree Rd #51,,5,down
+2150,13401,28 Punt Rd,Punt Rd/High St #28,,6,down
+2151,14033,29 Perth St,Perth St/High St #29,,6,down
+2152,14614,30 Prahran Station,Prahran Station/High St #30,,6,down
+2153,14728,31 Chapel St,Chapel St/High St #31,,6,down
+2154,15699,32 Hornby St,Hornby St/High St #32,,6,down
+2155,16610,33 Prahran RSL,Prahran RSL/High St  #33,,6,down
+2156,16718,34 Lewisham Rd,Lewisham Rd/High St #34,,6,down
+2157,16738,35 Williams Rd,Williams Rd/High St #35,,6,down
+2158,16739,36 Chatsworth Rd,Chatsworth Rd/High St #36,,6,down
+2159,16740,37 Airlie Ave,Airlie Ave/High St #37,,6,down
+2160,16741,38 Orrong Rd,Orrong Rd/High St #38,,6,down
+2161,16742,39 Auburn Gr & High St,Auburn Gr/High St #39,,6,down
+2162,16743,40 Armadale Station,Armadale Station/High St #40,,6,down
+2163,16744,41 Kooyong Rd,Kooyong Rd/High St #41,,6,down
+2164,16745,42 Huntingtower Rd,Huntingtower Rd/High St #42,,6,down
+2165,16746,43 Mercer Rd,Mercer Rd/High St #43,,6,down
+2166,16747,44 Glenferrie Rd,Glenferrie Rd/High St #44,,6,down
+2167,16748,45 De La Salle College ,De La Salle College/High St #45,,6,down
+2168,16749,46 Fraser St,Fraser St/High St #46,,6,down
+2169,16750,47 Dixon St,Dixon St/High St #47,,6,down
+2170,16751,48 Tooronga Rd,Tooronga Rd/High St #48,,6,down
+2171,16752,49 Harold Holt Swim Centre,Harold Holt Swim Centre/High St #49,,6,down
+2172,16753,50 Belmont Ave & High St,Belmont Ave/High St #50,,6,down
+2173,16754,51 Burke Rd,Burke Rd/High St #51,,6,down
+2174,16755,52 Boyanda Rd,Boyanda Rd/High St #52,,6,down
+2202,18730,134 Merribell Ave,Merribell Ave/Nicholson St #134,,1,up
+2203,18729,133 Harding St,Harding St/Nicholson St #133,,1,up
+2204,18728,132 Crozier St,Crozier St/Nicholson St #132,,1,up
+2205,18727,131 Rennie St,Rennie St/Nicholson St #131,,1,up
+2206,18726,130 The Avenue,The Avenue/Nicholson St #130,,1,up
+2207,18721,129 Moreland Rd,Moreland Rd/Holmes St #129,,"1, 6",up
+2208,18720,128 Mitchell St,Mitchell St/Holmes St #128,,"1, 6",up
+2209,18719,127 Albion St,Albion St/Lygon St #127,,"1, 6",up
+2210,18718,126 Stewart St,Stewart St/Lygon St #126,,"1, 6",up
+2211,18717,125 Blyth St,Blyth St/Lygon St #125,,"1, 6",up
+2212,18716,124 Victoria St,Victoria St/Lygon St #124,,"1, 6",up
+2213,18715,123 Albert St,Albert St/Lygon St #123,,"1, 6",up
+2214,18714,122 Glenlyon Rd,Glenlyon Rd/Lygon St #122,,"1, 6",up
+2215,18713,121 Weston St,Weston St/Lygon St #121,,"1, 6",up
+2216,18712,120 Brunswick Rd,Brunswick Rd/Lygon St #120,,"1, 6",up
+2218,18795,118 Pigdon St,Pigdon St/Lygon St #118,,"1, 6",up
+2219,18794,117 Richardson St,Richardson St/Lygon St #117,,"1, 6",up
+2220,18793,116 Fenwick St,Fenwick St/Lygon St #116,,"1, 6",up
+2221,18792,115 Melbourne Cemetery,Melbourne Cemetery/Lygon St #115,,"1, 6",up
+2222,18791,114 Princes,Princes St/Lygon St #114,,"1, 6",up
+2223,18790,113 Lytton St,Lytton St/Lygon St #113,,"1, 6",up
+2224,18789,112 Elgin St,Lygon St/Elgin St #112,,"1, 6",up
+2227,18229,17 Sturt St,Arts Precinct/Sturt St #17,,"1, 16, 72",down
+2228,18230,18 Grant St,Grant St/Sturt St #18,,"1, 16, 72",down
+2229,18231,19 Miles St,Miles St/Sturt St #19,,"1, 16, 72",down
+2230,18232,20 Kings Way,Kings Way/Sturt St #20,,"1, 16, 72",down
+2232,19305,22 Dorcas St & Eastern Rd,Dorcas St/Eastern Rd #22,,1,down
+2233,19306,23 Moray St,Moray St/Park St #23,,1,down
+2234,19307,24 Clarendon St,Clarendon St/Park St #24,,1,down
+2235,19308,25 Cecil St,Cecil St/Park St #25,,1,down
+2236,19309,26 Ferrars St,Ferrars St/Park St #26,,1,down
+2237,19310,27 Montague St,Montague St/Park St #27,,1,down
+2238,19311,28 Bridport St,Bridport St/Montague St #28,,1,down
+2239,19312,29 Merton St,Merton St/Victoria Ave #29,,1,down
+2240,19313,30 Richardson St,Richardson St/Victoria Ave #30,,1,down
+2241,19314,31 Graham St & Victoria Ave,Graham St/Victoria Ave #31,,1,down
+2253,18544, 24 Elliott Ave & Royal Park,Elliott Ave/Royal Park #24,,58,up
+2254,18545, 25 State Netball Hockey Centre ,State Netball Hockey Centre/Royal Park #25,,58,up
+2255,18546, 26 Melbourne Zoo,Melbourne Zoo/Royal Park #26,,58,up
+2256,18547,27 Royal Park Station,Royal Park Station/Royal Park #27,,58,up
+2257,18548, 28 Park St,Park St/Royal Park #28,,58,up
+2259,49277,29 Heller St & Grantham St,Heller St/Grantham St #29,,58,up
+2260,18550,30 Union Square Shopping Centre,Union Square Shopping Centre/Grantham St #30,,58,up
+2261,18551,31 Dawson St & Grantham St,Dawson St/Grantham St #31,,58,up
+2263,18553,33 Daly St & Dawson St,Daly St/Dawson St #33,,58,up
+2264,18554,34 Smith St,Smith St/Melville Rd #34,,58,up
+2265,18555,35 Victoria St,Victoria St/Melville Rd #35,,58,up
+2266,18556,36 Hope St,Hope St/Melville Rd #36,,58,up
+2267,18557,37 Albion St,Albion St/Melville Rd #37,,58,up
+2268,49278,38 Jacobs Reserve,Jacobs Reserve/Melville Rd #38,,58,up
+2270,18560,40 Moreland Rd,Moreland Rd/Melville Rd #40,,58,up
+2271,49279,41 Woodlands Ave,Woodlands Ave/Melville Rd #41,,58,up
+2272,49280,42 Reynard St,Reynard St/Melville Rd #42,,58,up
+2273,18563,43 Princes Tce,Princes Tce/Melville Rd #43,,58,up
+2274,18564,44 Brearley Pde,Brearley Pde/Melville Rd #44,,58,up
+2281,19595,20 Melrose St,Melrose St/Flemington Rd #20,,"57, 59",up
+2283,19597,22 Flemington Bridge Station,Flemington Bridge Station/Flemington Rd #22,,59,up
+2284,19598,23 Djerring Flemington Hub,Djerring Flemington Hub/Mt Alexander Rd  #23,,59,up
+2285,19599,24 Mooltan St,Mooltan St/Mt Alexander Rd #24,,59,up
+2286,19600,25 Mount Alexander College,Mount Alexander College/Mt Alexander Rd #25,,59,up
+2288,19602,27 Essendon Tram Depot,Essendon Tram Depot/Mt Alexander Rd #27,,59,up
+2289,19603,28 Middle St,Middle St/Mt Alexander Rd #28,,59,up
+2290,46896,29 Bank Street,Bank St/Mt Alexander Rd #29,,59,up
+2292,19606,31 Montgomery St,Montgomery St/Mt Alexander Rd #31,,59,up
+2294,19608,32 Moonee Ponds Junction,Moonee Ponds Junction/Pascoe Vale Rd #32,,"59, 82","down, up"
+2295,19609,34 Moonee Valley Civic Centre,Moonee Valley Civic Centre/Pascoe Vale Rd #34,,59,up
+2296,46898,35 Queens Park & Pascoe Vale Rd,Queens Park/Pascoe Vale Rd #35,,59,up
+2298,19625,37 Buckley St,Buckley St/Pascoe Vale Rd #37,,59,up
+2299,46900,38 Fletcher St,Fletcher St/Pascoe Vale Rd #38,,59,up
+2301,46902,40 Forbes Street,Forbes St/Fletcher St #40,,59,up
+2302,19657,41 Essendon Station,Essendon Station/Napier St #41,,59,up
+2303,19658,42 Shamrock St,Shamrock St/Mt Alexander Rd #42,,59,up
+2304,19659,43 Thistle St,Thistle St/Mt Alexander Rd #43,,59,up
+2305,19660,44 Thorn St,Thorn St/Mt Alexander Rd #44,,59,up
+2306,19661,45 Leake St,Leake St/Mt Alexander Rd #45,,59,up
+2308,19663,47 Mt Alexander Rd,Mt Alexander Rd/Keilor Rd #47,,59,up
+2309,19664,48 Service St,Service St/Keilor Rd #48,,59,up
+2310,19665,49 Essendon Nth Primary School ,Essendon North Primary School/Keilor Rd #49,,59,up
+2311,19666,50 Cooper St,Cooper St/Keilor Rd #50,,59,up
+2312,19667,51 Bradshaw St,Bradshaw St/Keilor Rd #51,,59,up
+2313,20774,52 Hoffmans Rd,Hoffmans Rd/Keilor Rd #52,,59,up
+2314,19670,53 Keilor Rd,Keilor Rd/Matthews Ave #53,,59,up
+2315,19671,54 Fullarton Rd,Fullarton Rd/Matthews Ave #54,,59,up
+2316,19672,55 Cameron St,Cameron St/Matthews Ave #55,,59,up
+2317,19673,56 Earl St,Earl St/Matthews Ave #56,,59,up
+2318,19674,57 Hawker St,Hawker St/Matthews Ave #57,,59,up
+2319,19675,58 Marshall Rd,Marshall Rd/Matthews Ave #58,,59,up
+2322,18533,22 Boundary Rd,Boundary Rd/Racecourse Rd #22,,57,up
+2323,18532,23 Stubbs St,Stubbs St/Racecourse Rd #23,,57,up
+2324,18531,24 Collett St,Collett St/Racecourse Rd #24,,57,up
+2325,18530,25 Wellington St,Wellington St/Racecourse Rd #25,,57,up
+2326,18529,26 Newmarket Station & Racecourse Rd,Newmarket Station/Racecourse Rd #26,,57,up
+2328,46893,28 Smithfield Road,Smithfield Rd/Racecourse Rd #28,,57,up
+2330,18526,30 Flemington Racecourse,Flemington Racecourse/Epsom Rd #30,,57,up
+2332,18524,32 Sandown Rd,Sandown Rd/Epsom Rd #32,,57,up
+2333,18523,33 Melbourne Showgrounds,Melbourne Showgrounds/Epsom Rd #33,,57,up
+2335,18521,35 Munro St,Munro St/Union Rd #35,,57,up
+2336,18520,36 St Leonards Rd,St Leonards Rd/Union Rd #36,,57,up
+2337,18519,37 Maribyrnong Rd,Maribyrnong Rd/Union Rd #37,,57,up
+2338,18516,38 Ferguson St,Ferguson St/Maribyrnong Rd #38,,"57, 82",up
+2339,18517,39 Bowen St,Bowen St/Maribyrnong Rd #39,,"57, 82",up
+2340,46903,40 Epsom Rd,Epsom Rd/Maribyrnong Rd #40,,"57, 82",up
+2342,18486,42 Clyde St,Clyde St/Raleigh Rd #42,,"57, 82",up
+2343,18487,43 Van Ness Ave,Van Ness Ave/Raleigh Rd #43,,"57, 82",up
+2344,18488,44 Warrs Rd,Warrs Rd/Raleigh Rd #44,,"57, 82",up
+2345,18489,45 Randall St,Randall St/Raleigh Rd #45,,"57, 82",up
+2346,18490,46 Rosamond Rd,Rosamond Rd/Raleigh Rd #46,,"57, 82",up
+2348,46823,48 Raleigh Rd,Raleigh Rd/Wests Rd #48,,82,up
+2352,46871,12 St Vincent's Plaza,St Vincent Plaza/Victoria St  #12,,11,up
+2353,4141,13 Gertrude St,Gertrude St/Brunswick St #13,,"11, 86",up
+2354,4142,14 Hanover St,Hanover St/Brunswick St #14,,"11, 86",up
+2355,4143,15 Bell St,Bell St/Brunswick St #15,,"11, 86",up
+2356,4144,16 Johnston St,Johnston St/Brunswick St #16,,"11, 86",up
+2357,4145,17 Leicester St,Leicester St/Brunswick St #17,,"11, 86",up
+2358,4146,18 Alexandra Pde,Alexandra Pde/Brunswick St #18,,"11, 86",up
+2359,4147,19 Newry St,Newry St/Brunswick St #19,,"11, 86",up
+2360,4148,20 Fitzroy Bowls Club,Fitzroy Bowls Club/Brunswick St #20,,"11, 86",up
+2361,4149,21 Alfred Cres,Alfred Cres/St Georges Rd #21,,"11, 86",up
+2362,4150,22 Scotchmer St,Scotchmer St/St Georges Rd #22,,"11, 86",up
+2363,4151,23 Park St,Park St/St Georges Rd #23,,"11, 86",up
+2364,4152,24 Holden St,Holden St/St Georges Rd #24,,"11, 86",up
+2365,4153,25 Miller St,Miller St/St Georges Rd #25,,"11, 86",up
+2366,4154,26 Clarke St,Clarke St/St Georges Rd #26,,"11, 86",up
+2367,4155,27 Westbourne Gv,Westbourne Gr/St Georges Rd #27,,"11, 86",up
+2368,4156,28 Sumner Ave,Sumner Ave/St Georges Rd #28,,"11, 86",up
+2369,4157,29 Arthurton Rd,Arthurton Rd/St Georges Rd #29,,"11, 86",up
+2370,4158,30 Gladstone Ave,Gladstone Ave/St Georges Rd #30,,"11, 86",up
+2371,4159,31 Bird Ave,Bird Ave/St Georges Rd #31,,"11, 86",up
+2372,4160,32 Normanby Ave,Normanby Ave/St Georges Rd #32,,"11, 86",up
+2373,4161,33 Hutton St,Hutton St/St Georges Rd #33,,"11, 86",up
+2374,4162,34 New Preston Depot ,Miller St/St Georges Rd #34,yes,"11, 86",up
+2375,4163,36 Bracken Ave,Bracken Ave/Miller St #36,,11,up
+2376,4164,37 Miller St Shopping Centre,Miller St/Gilbert Rd #37,,11,up
+2377,4165,38 Oakover Rd,Oakover Rd/Gilbert Rd #38,,11,up
+2378,4166,39 Latona Ave,Latona Ave/Gilbert Rd #39,,11,up
+2379,4167,40 Bell St,Bell St/Gilbert Rd #40,,11,up
+2380,4168,41 Bruce St,Bruce St/Gilbert Rd #41,,11,up
+2381,4169,42 Cramer St,Cramer St/Gilbert Rd #42,,11,up
+2382,4170,43 Murray Rd,Murray Rd/Gilbert Rd #43,,11,up
+2383,4171,44 Copper St,Cooper St/Gilbert Rd #44,yes,11,up
+2384,4172,45 Jacka St,Jacka St/Gilbert Rd #45,,11,up
+2385,4173,46 McNamara St,McNamara St/Gilbert Rd #46,,11,up
+2393,4324,126 City Rd,City Rd/Clarendon St #126,,12,down
+2394,4323,127 York St,York St/Clarendon St #127,,12,down
+2395,4331,128 Dorcas St,Dorcas St/Clarendon St #128,,12,down
+2396,4332,129 Park St,Park St/Clarendon St #129,,12,down
+2397,4333,130 Albert Rd,Albert Rd/Clarendon St #130,,12,down
+2398,4334,131 Melbourne Sports & Aquatic Centre,Melbourne Sports & Aquatic Centre/Albert Rd #131,,12,down
+2399,4384,132 Canterbury Rd & Albert Road Dr,Canterbury Rd/Albert Rd #132,,12,down
+2400,4440,133 Canterbury Rd,Canterbury Rd/Mills St #133,,12,down
+2401,4441,134 Carter St,Carter St/Mills St #134,,12,down
+2402,4442,135 Richardson St,Richardson St/Mills St #135,,12,down
+2403,4443,136 Danks St,Danks St/Mills St #136,,12,down
+2404,4444,137 Harold St,Harold St/Danks St #137,,12,down
+2405,4449,138 Armstrong St,Armstrong St/Danks St #138,,12,down
+2406,4448,139 Langridge St,Langridge St/Patterson St #139,,12,down
+2407,4447,140 Fraser St,Fraser St/Patterson St #140,,12,down
+2408,4446,141 Cowderoy St,Cowderoy St/Park St #141,,12,down
+2409,4445,142 Mary St,Mary St/Park St #142,,12,down
+2412,16735,12 Morrah St,Morrah St/Royal Pde #12,,19,up
+2413,16734,13 Gatehouse St,Gatehouse St/Royal Pde #13,,19,up
+2414,16733,14 Macarthur Rd,Macarthur Rd/Royal Pde #14,,19,up
+2415,16732,15 Leonard St,Leonard St/Royal Pde #15,,19,up
+2416,16731,16 Walker St,Walker St/Royal Pde #16,,19,up
+2417,16730,17 Ievers St,Ievers St/Royal Pde #17,,19,up
+2419,16728,19 Brunswick Rd,Brunswick Rd/Sydney Rd #19,,19,up
+2420,16727,20 Barkly Square,Barkly Square/Sydney Rd #20,,19,up
+2421,16726,21 Dawson St,Dawson St/Sydney Rd #21,,19,up
+2422,16725,22 Albert St,Albert St/Sydney Rd #22,,19,up
+2423,16724,23 Victoria St,Victoria St/Sydney Rd #23,,19,up
+2424,16723,24 Blyth St,Blyth St/Sydney Rd #24,,19,up
+2425,16722,25 Stewart St,Stewart St/Sydney Rd #25,,19,up
+2426,16721,26 Albion St,Albion St/Sydney Rd #26,,19,up
+2427,16720,27 Brunswick Tram Depot,Brunswick Tram Depot/Sydney Rd #27,,19,up
+2428,16719,28 Moreland Rd,Moreland Rd/Sydney Rd #28,,19,up
+2429,21961,29 Moore St,Moore St/Sydney Rd #29,,19,up
+2430,16717,30 The Avenue,The Avenue/Sydney Rd #30,,19,up
+2431,16716,31 Reynard St,Reynard St/Sydney Rd #31,,19,up
+2432,16715,32 Munro St,Munro St/Sydney Rd #32,,19,up
+2433,16714,33 Victoria St,Victoria St/Sydney Rd #33,,19,up
+2434,16713,34 Bell St,Bell St/Sydney Rd #34,,19,up
+2436,2113,36 Rogers St,Rogers St/Sydney Rd #36,,19,up
+2437,1784,37 Gaffney St,Gaffney St/Sydney Rd #37,,19,up
+2438,1292,38 Renown St,Renown St/Sydney Rd #38,,19,up
+2439,378,39 Mercy College,Mercy College/Sydney Rd #39,,19,up
+2441,22109,131 St Kilda Rd,St Kilda Rd/Fitzroy St #131,,16,down
+2442,22111,132 Princes St,Princes St/Fitzroy St #132,,16,down
+2444,18625,33 Barkly St,Barkly St/Carlisle St #33,,16,down
+2445,18624,34 Greeves St,Greeves St/Carlisle St #34,,16,down
+2446,18623,35 Brighton Rd,St Kilda Rd/Carlisle St #35,yes,16,down
+2452,20524,48 Hawthorn Rd & Dandenong Rd,Hawthorn Rd/Dandenong Rd #48,,16,down
+2453,20526,53 Malvern Station,Malvern Station/Glenferrie Rd #53,,16,down
+2454,20528,54 Wattletree Rd,Wattletree Rd/Glenferrie Rd #54,,16,down
+2455,20530,55 Llaneast St,Llaneast St/Glenferrie Rd #55,,16,down
+2456,20532,56 Malvern Tram Depot,Malvern Tram Depot/Glenferrie Rd #56,,16,down
+2457,20534,57 High St,High St/Glenferrie Rd #57,,16,down
+2458,20536,58 Bell St,Bell St/Glenferrie Rd #58,,16,down
+2459,20538,59 Malvern Rd,Malvern Rd/Glenferrie Rd #59,,16,down
+2460,20540,60 Stonnington Pl,Stonnington Pl/Glenferrie Rd #60,,16,down
+2461,20542,61 Moorakyne Ave,Moorakyne Ave/Glenferrie Rd #61,,16,down
+2462,20544,62 Mayfield Ave,Mayfield Ave/Glenferrie Rd #62,,16,down
+2463,20546,63 Toorak Rd,Toorak Rd/Glenferrie Rd #63,,16,down
+2464,20548,64 Mernda Rd,Mernda Rd/Glenferrie Rd #64,,16,down
+2465,20550,65 Kooyong Station & Glenferrie Rd,Kooyong Station/Glenferrie Rd #65,,16,down
+2466,20552,66 Kooyong Tennis Centre,Kooyong Tennis Centre/Glenferrie Rd #66,,16,down
+2467,20554,67 Gardiner Rd,Gardiner Rd/Glenferrie Rd #67,,16,down
+2468,20556,68 Callantina Rd,Callantina Rd/Glenferrie Rd #68,,16,down
+2469,20558,69 South St,South St/Glenferrie Rd #69,,16,down
+2470,20560,70 Riversdale Rd,Riversdale Rd/Glenferrie Rd #70,,16,down
+2471,20562,71 Urquhart St,Urquhart St/Glenferrie Rd #71,,16,down
+2472,20564,72 Manningtree Rd,Manningtree Rd/Glenferrie Rd #72,,16,down
+2473,20566,73 Burwood Rd,Burwood Rd/Glenferrie Rd #73,,16,down
+2474,20569,74 Glenferrie Station,Glenferrie Station/Glenferrie Rd #74,,16,down
+2475,20570,75 Chrystobel Cr,Chrystobel Cres/Glenferrie Rd #75,,16,down
+2476,20572,76 Johnson St,Johnson St/Glenferrie Rd #76,,16,down
+2477,20584,77 Barkers Rd,Barkers Rd/Glenferrie Rd #77,,16,down
+2478,20590,78 Fitzwilliam St,Fitzwilliam St/Glenferrie Rd #78,,16,down
+2479,20592,79 Wellington St,Wellington St/Glenferrie Rd #79,,16,down
+2513,6133,12 Moor St,Moor St/Nicholson St #12,,96,up
+2515,6135,13 Johnston St,Johnston St/Nicholson St #13,,96,up
+2516,6136,14 Rose St,Rose St/Nicholson St #14,,96,up
+2517,6137,15 Alexandra Pde,Alexandra Pde/Nicholson St #15,,96,up
+2518,6138,16 Freeman St,Freeman St/Nicholson St #16,,96,up
+2520,6140,17 Reid St,Reid St/Nicholson St #17,,96,up
+2521,6141,18 Scotchmer St,Scotchmer St/Nicholson St #18,,96,up
+2522,6142,19 Brunswick Rd,Brunswick Rd/Nicholson St #19,,96,up
+2523,6143,20 Miller St,Miller St/Nicholson St #20,,96,up
+2524,6144,21 Glenlyon Rd,Glenlyon Rd/Nicholson St #21,,96,up
+2525,6145,22 Albert St,Albert St/Nicholson St #22,,96,up
+2531,20494,126 City Rd,City Rd/Light Rail #126,,96,down
+2532,20496,127 South Melbourne,South Melbourne Station/Light Rail #127,,96,down
+2533,20498,128 Albert Park,Albert Park Station/Light Rail #128,,96,down
+2534,20500,129 Melbourne Sports and Aquatic Centre,Melbourne Sports and Aquatic Centre/Light Rail #129,,96,down
+2535,20502,130 Middle Park,Middle Park/Light Rail #130,,96,down
+2536,20504,131 Fraser St,Fraser St/Light Rail #131,,96,down
+2537,20506,132 St Kilda Station,St Kilda Station/Fitzroy St #132,,96,down
+2538,20508,133 Canterbury Rd,Canterbury Rd/Fitzroy St #133,,"16, 96",down
+2539,20510,134 Park St,Park St/Fitzroy St #134,,"16, 96",down
+2540,20513,135 Jacka Blvd,Catani Gardens/Fitzroy St #135,yes,"16, 96",down
+2541,20515,136 The Esplanade,Alfred Square/The Esplanade #136,,"16, 96",down
+2543,20519,138 Luna Park,Luna Park/The Esplanade #138,,"16, 96",down
+2553,18723,131 De Carle St,De Carle St/Moreland Rd #131,,"1, 6",up
+2554,18722,130 Barrow St,Barrow St/Moreland Rd #130,,"1, 6",up
+2561,52113,123 Fawkner Park,Fawkner Park/Toorak Rd #123,,58,down
+2562,19322,124 Walsh St,Walsh St/Toorak Rd #124,,58,down
+2563,19323,125 Punt Rd,Punt Rd/Toorak Rd #125,,58,down
+2565,19325,127 South Yarra Station,South Yarra Station/Toorak Rd #127,,58,down
+2566,19326,128 Chapel St,Chapel St/Toorak Rd #128,,58,down
+2567,19327,129 Tivoli Rd & Toorak Rd,Tivoli Rd/Toorak Rd #129,,58,down
+2568,19328,130 Hawksburn Rd & Toorak Rd,Hawksburn Rd/Toorak Rd #130,,58,down
+2569,19329,131 Williams Rd,Williams Rd/Toorak Rd #131,,58,down
+2570,19330,132 Toorak Village,Toorak Village/Toorak Rd #132,,58,down
+2571,19331,133 Grange Rd,Grange Rd/Toorak Rd #133,,58,down
+2572,19332,134 Orrong Rd,Orrong Rd/Toorak Rd #134,,58,down
+2573,19333,135 Woorigoleen Rd,Woorigoleen Rd/Toorak Rd #135,,58,down
+2574,19334,136 Irving Rd,Irving Rd/Toorak Rd #136,,58,down
+2575,19335,137 Kooyong Rd,Kooyong Rd/Toorak Rd #137,,58,down
+2576,19336,138 Moonga Rd,Moonga Rd/Toorak Rd #138,,58,down
+2626,18899,26 Alfred Hospital,Alfred Hospital/Commercial Rd #26,,72,down
+2627,18918,27 Punt Rd,Punt Rd/Commercial Rd #27,,72,down
+2628,18923,28 Braille Library,Braille Library/Commercial Rd #28,,72,down
+2629,18931,29 Porter St,Porter St/Commercial Rd #29,,72,down
+2630,18933,30 Prahran Market,Prahran Market/Commercial Rd #30,,72,down
+2631,18934,31 Chapel St,Chapel St/Commercial Rd #31,,72,down
+2632,18935,32 Surrey Rd,Surrey Rd/Malvern Rd #32,,72,down
+2633,18936,33 Francis St,Francis St/Malvern Rd #33,,72,down
+2634,18937,34 Williams Rd,Williams Rd/Malvern Rd #34,,72,down
+2635,18938,35 Mathoura Rd,Mathoura Rd/Malvern Rd #35,,72,down
+2636,18939,36 A'Beckett St,A'Beckett St/Malvern Rd #36,,72,down
+2637,18940,37 Toorak Station ,Toorak Station/Malvern Rd #37,,72,down
+2638,18941,38 Clendon Rd,Clendon Rd/Malvern Rd #38,,72,down
+2639,18942,39 Irving Rd,Irving Rd/Malvern Rd #39,,72,down
+2640,18943,40 Kooyong Rd,Kooyong Rd/Malvern Rd #40,,72,down
+2641,18944,41 Albany Rd,Albany Rd/Malvern Rd #41,,72,down
+2642,18945,42 Lauriston Girls School,Lauriston Girls School/Malvern Rd #42,,72,down
+2643,18946,43 Glenferrie Rd,Glenferrie Rd/Malvern Rd #43,,72,down
+2644,18947,44 Plant St,Plant St/Malvern Rd #44,,72,down
+2645,18948,45 Elizabeth St & Malvern Rd,Elizabeth St/Malvern Rd #45,,72,down
+2646,18949,46 Meredith St,Meredith St/Malvern Rd #46,,72,down
+2647,18950,47 Tooronga Rd,Tooronga Rd/Malvern Rd #47,,72,down
+2648,18951,48 Edgar St,Edgar St/Malvern Rd #48,,72,down
+2649,18952,49 Kenilworth Gr,Kenilworth Gr/Malvern Rd #49,,72,down
+2650,18953,50 Burke Rd & Malvern Rd,Burke Rd/Malvern Rd #50,,72,down
+2651,18954,51 Gardiner Station,Gardiner Station/Burke Rd #51,,72,down
+2652,18955,52 MacDonald St,Harris Ave/Burke Rd #52,yes,72,down
+2654,18957,54 Toorak Rd,Toorak Rd/Burke Rd #54,,72,down
+2655,18958,55 Middle Rd,Middle Rd/Burke Rd #55,,72,down
+2656,18959,56 Anderson Rd,Anderson Rd/Burke Rd #56,,72,down
+2657,18960,57 Pine Ave,Pine Ave/Burke Rd #57,,72,down
+2658,18961,58 Leura Gr,Leura Gr/Burke Rd #58,,72,down
+2659,18962,59 Pleasant Rd,Pleasant Rd/Burke Rd #59,,72,down
+2661,18964,61 Riversdale Rd & Burke Rd,Riversdale Rd/Burke Rd #61,,72,down
+2662,18965,62 Camberwell Shopping Centre,Camberwell Shopping Centre/Burke Rd #62,,72,down
+2663,18966,63 Prospect Hill Rd,Prospect Hill Rd/Burke Rd #63,,72,down
+2664,18967,64 Camberwell Station,Camberwell Station/Burke Rd #64,,72,down
+2665,18968,65 Victoria Rd,Victoria Rd/Burke Rd #65,,72,down
+2666,18969,66 Rathmines Rd,Rathmines Rd/Burke Rd #66,,72,down
+2667,18970,67 Camberwell Girls Grammar,Camberwell Girls Grammar/Burke Rd #67,,72,down
+2668,18971,68 Mont Albert Rd,Mont Albert Rd/Burke Rd #68,,72,down
+2669,18972,69 Sackville St,Sackville St/Burke Rd #69,,72,down
+2707,19304,125 Clarendon St Junction,Clarendon St Junction/Normanby Rd #125,,"109, 12, 96",down
+2708,19721,125A Southbank Tram Depot,Southbank Tram Depot/Light Rail #125A,,"109, 12, 96",down
+2709,19722,126 Montague St,Montague St/Light Rail #126,,109,down
+2710,19723,127 North Port,North Port Station/Light Rail #127,,109,down
+2711,19724,128 Graham St & Station St,Graham St/Light Rail #128,,109,down
+2713,19374,13 Lansdowne St,Lansdowne St/Victoria Pde #13,,"109, 12",up
+2715,22100,15 Smith St,Smith St/Victoria Pde #15,,"109, 12",up
+2716,19377,16 Wellington St,Wellington St/Victoria Pde #16,,"109, 12",up
+2718,19379,18 Hoddle St,Hoddle St/Victoria Pde #18,,"109, 12",up
+2719,19381,19 North Richmond Station,North Richmond Station/Victoria St #19,,"109, 12",up
+2720,19382,20 Lennox St,Lennox St/Victoria St #20,,"109, 12",up
+2721,19383,21 Church St,Church St/Victoria St #21,,"109, 12",up
+2722,19384,22 Mckay St,McKay St/Victoria St #22,,"109, 12",up
+2723,19385,23 Flockhart St,Flockhart St/Victoria St #23,,"109, 12",up
+2724,19386,24 Victoria Gardens,Victoria Gardens/Victoria St #24,,"109, 12",up
+2725,19387,25 River Blvd,River Bvd/Victoria St #25,,109,up
+2727,19389,27 Findon Cres,Findon Cres/Barkers Rd #27,,109,up
+2729,19391,29 High St,High St/Barkers Rd #29,,109,up
+2731,19393,31 Stevenson St,Stevenson St/High St #31,,"109, 48",up
+2732,19394,32 Kew Junction,Kew Junction/High St #32,,"109, 48",up
+2733,19395,33 Kew Shopping Centre,Kew Shopping Centre/High St #33,,"109, 48",up
+2734,19396,34 High St & Cotham Rd,High St/Cotham Rd #34,,109,up
+2735,19397,35 Charles St,Charles St/Cotham Rd #35,,109,up
+2736,19398,36 Glenferrie Rd,Glenferrie Rd/Cotham Rd #36,,109,up
+2737,19399,37 Belmont Ave,Belmont Ave/Cotham Rd #37,,109,up
+2738,19400,38 Marshall Ave,Marshall Ave/Cotham Rd #38,,109,up
+2739,19401,39 Florence Ave & Cotham Rd,Florence Ave/Cotham Rd #39,,109,up
+2740,19402,40 St George's Hospital ,St George's Hospital/Cotham Rd #40,,109,up
+2741,19403,41 Kew Traffic School,Kew Traffic School/Cotham Rd #41,,109,up
+2742,19404,42 Burke Rd,Burke Rd/Cotham Rd #42,,109,up
+2743,19405,43 Deepdene Shopping Centre,Deepdene Shopping Centre/Whitehorse Rd #43,,109,up
+2744,19406,44 Deepdene Park,Deepdene Park/Whitehorse Rd #44,,109,up
+2745,19407,45 Hardwicke St,Hardwicke St/Whitehorse Rd #45,,109,up
+2746,19408,46 Balwyn Cinema,Balwyn Cinema/Whitehorse Rd #46,,109,up
+2747,19409,47 Balwyn Rd,Balwyn Rd/Whitehorse Rd #47,,109,up
+2748,19410,48 Balwyn Shopping Centre,Balwyn Shopping Centre/Whitehorse Rd #48,,109,up
+2749,19411,49 Northcote Ave,Northcote Ave/Whitehorse Rd #49,,109,up
+2750,19412,50 Wharton St,Wharton St/Whitehorse Rd #50,,109,up
+2751,19413,51 Narrak Rd,Narrak Rd/Whitehorse Rd #51,,109,up
+2753,19414,53 Union Rd,Union Rd/Whitehorse Rd #53,,109,up
+2754,19416,54 Inglisby Rd,Inglisby Rd/Whitehorse Rd #54,,109,up
+2755,19417,55 Hood St,Hood St/Whitehorse Rd #55,,109,up
+2756,19418,56 Elgar Rd,Elgar Rd/Whitehorse Rd #56,,109,up
+2757,19419,57 Nelson Rd,Nelson Rd/Whitehorse Rd #57,,109,up
+2761,19466,8 Richmond Station,Richmond Station/Swan St #8,,70,up
+2762,19465,9 Lennox St,Lennox St/Swan St #9,,70,up
+2763,19464,10 Swan St Shopping Centre,Swan Street Shopping Centre/Swan St #10,,70,up
+2764,19463,11 East Richmond Station,East Richmond Station/Swan St #11,,70,up
+2765,19462,12 Coppin St,Coppin St/Swan St #12,,70,up
+2766,19461,13 Edinburgh St,Edinburgh St/Swan St #13,,70,up
+2767,19460,14 Burnley Station & Swan St,Burnley St/Swan St #14,,70,up
+2768,19459,15 Stawell St,Stawell St/Swan St #15,,70,up
+2769,19458,16 Park Gve,Park Gr/Swan St #16,,70,up
+2770,19457,17 Madden Gr,Madden Gr/Swan St #17,,70,up
+2771,19456,18 Yarra Blvd,Yarra Bvd/Swan St #18,,70,up
+2773,19441,41 Camberwell Market,Camberwell Market/Riversdale Rd #41,,70,up
+2774,19440,42 Fermanagh Rd,Fermanagh Rd/Riversdale Rd #42,,70,up
+2775,19439,43 Trafalgar Rd,Trafalgar Rd/Riversdale Rd #43,,70,up
+2776,19438,44 Derby St,Derby St/Riversdale Rd #44,,70,up
+2778,19436,46 Riversdale Station,Riversdale Station/Riversdale Rd #46,,70,up
+2779,19435,47 Willow Gr,Willow Gr/Riversdale Rd #47,,70,up
+2780,19434,48 Cooloongatta Rd,Cooloongatta Rd/Riversdale Rd #48,,70,up
+2781,19433,49 Glyndon Rd,Glyndon Rd/Riversdale Rd #49,,70,up
+2782,19432,50 Wattle Valley Rd,Wattle Valley Rd/Riversdale Rd #50,,70,up
+2783,19431,51 Highfield Rd,Highfield Rd/Riversdale Rd #51,,70,up
+2784,19430,52 Lockhart St,Lockhart St/Riversdale Rd #52,,70,up
+2785,19429,53 Essex Rd,Essex Rd/Riversdale Rd #53,,70,up
+2786,19428,54 Through Rd,Through Rd/Riversdale Rd #54,,70,up
+2787,19427,55 Union Rd,Union Rd/Riversdale Rd #55,,70,up
+2788,19426,56 Warrigal Rd,Warrigal Rd/Riversdale Rd #56,,70,up
+2789,19425,57 Glendale St,Glendale St/Riversdale Rd #57,,70,up
+2790,19424,58 Wattle Park,Wattle Park/Riversdale Rd #58,,70,up
+2791,19423,59 Alandale St,Alandale St/Riversdale Rd #59,,70,up
+2792,19422,60 Ferndale St,Ferndale St/Riversdale Rd #60,,70,up
+2813,6058,13 Brunswick St,Brunswick St/Gertrude St #13,,86,up
+2814,6057,14 Napier St,Napier St/Gertrude St #14,,86,up
+2815,6056,15 Smith St,Smith St/Gertrude St #15,,86,up
+2817,6054,17 Charles St,Charles St/Smith St #17,,86,up
+2818,6053,18 Hodgson St,Hodgson St/Smith St #18,,86,up
+2819,6052,19 Johnston St,Johnston St/Smith St #19,,86,up
+2820,6051,20 Rose St,Rose St/Smith St #20,,86,up
+2821,6050,21 Alexandra Pde,Alexandra Pde/Smith St #21,,86,up
+2822,6049,22 Smith St,Smith St/Queens Pde #22,,86,up
+2823,6048,23 Wellington St,Wellington St/Queens Pde #23,,86,up
+2824,6047,24 Michael St,Michael St/Queens Pde #24,,86,up
+2825,6046,25 Clifton Hill Interchange,Clifton Hill Interchange/Queens Pde #25,,86,up
+2826,6045,26 Walker St,Walker St/High St #26,,86,up
+2827,6044,27 Westgarth St,Westgarth St/High St #27,,86,up
+2830,6041,30 Clarke St,Clarke St/High St #30,,86,up
+2831,6040,31 Northcote Town Hall,Northcote Town Hall/High St #31,,86,up
+2832,6039,32 Mitchell St,Mitchell St/High St #32,,86,up
+2833,6038,33 Arthurton Rd,Arthurton Rd/High St #33,,86,up
+2834,6037,34 Bent St,Bent St/High St #34,,86,up
+2835,6036,35 Dennis St,Dennis St/High St #35,,86,up
+2836,6035,36 Darebin Rd,Darebin Rd/High St #36,,86,up
+2837,6034,37 Woolton Ave & High St,Woolton Ave/High St #37,,86,up
+2838,20980,38 Normanby Ave,Normanby Ave/High St #38,,86,up
+2839,6032,39 Ballantyne St,Ballantyne St/High St #39,,86,up
+2840,4206,40 Mansfield St,Mansfield St/High St #40,,86,up
+2841,4205,41 Blythe St,Blythe St/High St #41,,86,up
+2842,4204,42 Miller St,Miller St/High St #42,,86,up
+2843,4203,43 Raglan St,Raglan St/Plenty Rd #43,,86,up
+2844,4202,44 Seymour St,Seymour St/Plenty Rd #44,,86,up
+2845,4201,45 Bell St,Bell St/Plenty Rd #45,,86,up
+2847,4199,47 David St,David St/Plenty Rd #47,,86,up
+2848,4198,48 Gower St,Gower St/Plenty Rd #48,,86,up
+2849,4197,49 Murray Rd,Murray Rd/Plenty Rd #49,,86,up
+2850,4196,50 Sylvester Gr & Plenty Rd,Sylvester Gr/Plenty Rd #50,,86,up
+2851,4195,51 Wood St,Wood St/Plenty Rd #51,,86,up
+2852,46869,52 Tyler St,Tyler St/Plenty Rd #52,,86,up
+2853,4193,53 Ethel Gv,Ethel Gr/Plenty Rd #53,,86,up
+2854,4192,54 Wilkinson St & Plenty Rd,Wilkinson St/Plenty Rd #54,,86,up
+2855,4191,55 Boldrewood Pde,Boldrewood Pde/Plenty Rd #55,,86,up
+2856,4190,56 Loddon Ave,Loddon Ave/Plenty Rd #56,,86,up
+2857,4189,57 Reservoir High School,Reservoir High School/Plenty Rd #57,,86,up
+2858,4188,58 Browning St,Browning St/Plenty Rd #58,,86,up
+2859,4187,59 Preston Cemetery,Preston Cemetery/Plenty Rd #59,,86,up
+2860,4186,60 La Trobe University,La Trobe University/Plenty Rd #60,,86,up
+2861,4185,61 Bundoora Park,Bundoora Park/Plenty Rd #61,,86,up
+2862,4183,62 Bundoora MFB,Bundoora MFB/Plenty Rd #62,,86,up
+2863,4182,63 Greenwood Dr,Greenwood Dr/Plenty Rd #63,,86,up
+2864,4181,64 Mount Cooper Dr & Plenty Rd,Mount Cooper Dr/Plenty Rd #64,,86,up
+2865,4180,65 Grimshaw St,Grimshaw St/Plenty Rd #65,,86,up
+2866,4179,66 Settlement Rd,Settlement Rd/Plenty Rd #66,,86,up
+2867,4178,67 Bundoora Square Shopping Centre,Bundoora Square SC/Plenty Rd #67,,86,up
+2868,4177,68 Greenhills Rd,Greenhills Rd/Plenty Rd #68,,86,up
+2869,4176,69 Taunton Dr,Taunton Dr/Plenty Rd #69,,86,up
+2870,4175,70 Clements Dr & Plenty Rd,Clements Dr/Plenty Rd #70,,86,up
+2876,18341,24 Grattan St,Grattan St/Church St #24,,48,up
+2877,18342,25 Brook St,Brook St/Church St #25,,48,up
+2878,18343,26 Barkers Rd,Barkers Rd/Church St #26,,48,up
+2879,18347,34 Pakington St,Pakington St/High St #34,,48,up
+2880,18348,35 Cobden St,Cobden St/High St #35,,48,up
+2881,18349,36 Parkhill Rd,Parkhill Rd/High St #36,,48,up
+2882,18350,37 Kew Cemetery,Kew Cemetery/High St #37,,48,up
+2883,18351,38 Victoria Park,Victoria Park/High St #38,,48,up
+2884,18352,39 Harp Rd,Harp Rd/High St #39,,48,up
+2885,18353,40 Harp Village,Harp Village/High St #40,,48,up
+2886,18354,41 Clyde St,Clyde St/High St #41,,48,up
+2887,18355,42 Irymple Ave,Irymple Ave/High St #42,,48,up
+2888,18356,43 Kew High School,Kew High School/High St #43,,48,up
+2889,18357,44 Burke Rd,Burke Rd/High St #44,,48,up
+2891,18359,46 Wattle Ave,Wattle Ave/Doncaster Rd #46,,48,up
+2892,18360,47 North Balwyn Shopping Centre,North Balwyn Shopping Centre/Doncaster Rd #47,,48,up
+2893,18361,48 Sunburst Ave,Sunburst Ave/Doncaster Rd #48,,48,up
+2894,18362,49 CityView Rd,Cityview Rd/Doncaster Rd #49,,48,up
+2895,18363,50 Hill Rd,Hill Rd/Doncaster Rd #50,,48,up
+2915,19706,15 Epworth Hospital,Epworth Hospital/Bridge Rd #15,,"48, 75",up
+2917,19708,17 Bosisto St,Bosisto St/Bridge Rd #17,,"48, 75",up
+2918,19709,18 Church St,Church St/Bridge Rd #18,,"48, 75",up
+2919,19710,19 Richmond Town Hall,Richmond Town Hall/Bridge Rd #19,,"48, 75",up
+2920,19711,20 Coppin St,Coppin St/Bridge Rd #20,,"48, 75",up
+2921,19712,21 Burnley St,Burnley St/Bridge Rd #21,,"48, 75",up
+2922,19713,22 Yarra Blvd,Yarra Bvd/Bridge Rd #22,,"48, 75",up
+2923,22560,23 Hawthorn Bridge,Hawthorn Bridge/Bridge Rd #23,,"48, 75",up
+2925,20778,25 St James Park,St James Park/Burwood Rd #25,,75,up
+2926,20781,26 Hawthorn Station,Hawthorn Railway Station/Burwood Rd #26,,75,up
+2927,20783,27 Power St,Power St/Burwood Rd #27,,75,up
+2928,20784,28 Wattle Rd,Wattle Rd/Power St #28,,75,up
+2929,19454,29 Riversdale Junction,Riversdale Junction/Riversdale Rd #29,,"70, 75",up
+2930,19452,30 Through St,Through St/Riversdale Rd #30,,"70, 75",up
+2931,19451,31 Fordholm Rd,Fordholm Rd/Riversdale Rd #31,,"70, 75",up
+2932,19450,32 Glenferrie Rd,Glenferrie Rd/Riversdale Rd #32,,"70, 75",up
+2933,19449,33 Berkeley St,Berkeley St/Riversdale Rd #33,,"70, 75",up
+2934,19448,34 Kooyongkoot Rd,Kooyongkoot Rd/Riversdale Rd #34,,"70, 75",up
+2935,19447,35 Robinson Rd,Robinson Rd/Riversdale Rd #35,,"70, 75",up
+2936,19446,36 Auburn Rd,Auburn Rd/Riversdale Rd #36,,"70, 75",up
+2937,19445,37 Tooronga Rd,Tooronga Rd/Riversdale Rd #37,,"70, 75",up
+2938,19444,38 Hastings Rd,Hastings Rd/Riversdale Rd #38,,"70, 75",up
+2939,19443,39 Camberwell Tram Depot,Camberwell Tram Depot/Riversdale Rd #39,,"70, 75",up
+2940,19442,40 Camberwell Junction,Camberwell Junction/Riversdale Rd #40,,"70, 75",up
+2941,21061,41 Riversdale Rd,Burke Rd/Camberwell Rd #41,yes,75,up
+2942,21062,42 Camberwell Primary School,Camberwell Primary School/Camberwell Rd #42,,75,up
+2943,21064,43 Camberwell Civic Centre,Camberwell Civic Centre/Camberwell Rd #43,,75,up
+2944,21066,44 Trafalgar Rd,Trafalgar Rd/Camberwell Rd #44,,75,up
+2945,21068,45 Bowen St,Bowen St/Camberwell Rd #45,,75,up
+2946,21070,46 Christowel St,Christowel St/Camberwell Rd #46,,75,up
+2947,21072,47 Maple Cres,Maple Cres/Camberwell Rd #47,,75,up
+2948,21074,48 Orrong Cres,Orrong Cres/Camberwell Rd #48,,75,up
+2949,21076,49 Tyrone St,Tyrone St/Camberwell Rd #49,,75,up
+2950,21078,50 Fordham Gardens,Fordham Gardens/Camberwell Rd #50,,75,up
+2951,21080,51 Toorak Rd,Toorak Rd/Camberwell Rd #51,,75,up
+2952,21081,52 Summerhill Rd,Summerhill Rd/Toorak Rd #52,,75,up
+2953,21083,53 Highfield Rd,Highfield Rd/Toorak Rd #53,,75,up
+2954,21085,54 Oberwyl Rd,Oberwyl Rd/Toorak Rd #54,,75,up
+2955,21087,55 Through Rd,Through Rd/Toorak Rd #55,,75,up
+2956,21089,56 Barkly St & Toorak Rd,Barkly St/Toorak Rd #56,,75,up
+2957,21091,57 Fairview Ave,Fairview Ave/Toorak Rd #57,,75,up
+2958,21093,58 Warrigal Rd & Burwood Hwy,Warrigal Rd/Burwood Hwy #58,,75,up
+2959,21095,59 Somers St,Somers St/Burwood Hwy #59,,75,up
+2960,21097,60 Roslyn St,Roslyn St/Burwood Hwy #60,,75,up
+2961,21099,61 Presbyterian Ladies College,Presbyterian Ladies College/Burwood Hwy #61,,75,up
+2962,21101,62 Elgar Rd,Elgar Rd/Burwood Hwy #62,,75,up
+2963,21103,63 Deakin University,Deakin University/Burwood Hwy #63,,75,up
+2964,21106,64 Station St,Station St/Burwood Hwy #64,,75,up
+2965,21107,65 Starling St,Starling St/Burwood Hwy #65,,75,up
+2966,21110,66 Middleborough Rd,Middleborough Rd/Burwood Hwy #66,,75,up
+2967,21111,67 Old Burwood Rd,Old Burwood Rd/Burwood Hwy #67,,75,up
+2968,21113,68 Benwerrin Reserve,Benwerrin Reserve/Burwood Hwy #68,,75,up
+2969,21115,69 Keats St,Keats St/Burwood Hwy #69,,75,up
+2970,21118,70 Blackburn Rd,Blackburn Rd/Burwood Hwy #70,,75,up
+2971,21120,71 Sevenoaks Rd,Sevenoaks Rd/Burwood Hwy #71,,75,up
+2972,21122,72 Lakeside Dr & Burwood Hwy,Lakeside Dr/Burwood Hwy #72,,75,up
+2973,21124,73 Springvale Rd,Springvale Rd/Burwood Hwy #73,,75,up
+2974,21125,74 Stanley Rd,Stanley Rd/Burwood Hwy #74,,75,up
+3001,19489,1 Melbourne University,Melbourne University/Swanston St #1,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3003,19491,3 Lincoln Square ,Lincoln Square/Swanston St #3,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3004,19492,4 Queensberry St,Queensberry St/Swanston St #4,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3007,19494,7 RMIT University ,RMIT University/Swanston St #7,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3008,19495,8 Melbourne Central Station,Melbourne Central Station/Swanston St #8,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3010,19497,10 Bourke Street Mall,Bourke Street Mall/Swanston St #10,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3011,19498,11 Collins St & Swanston St,Collins St/Swanston St #11,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3013,19499,13 Flinders Street Station,Flinders Street Station/Swanston St #13,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3014,19500,14 Arts Precinct ,Arts Precinct/St Kilda Rd #14,,"1, 16, 3, 5, 6, 64, 67, 72",down
+3017,46881,17 Grant St - Police Memorial ,Grant St-Police Memorial/St Kilda Rd #17,,"16, 3, 5, 6, 64, 67, 72",down
+3019,19504,19 Shrine of Remembrance ,Shrine of Remembrance/St Kilda Rd #19,,"16, 3, 5, 6, 64, 67, 72",down
+3020,46849,20 Anzac Station,Anzac Station/St Kilda Rd #20,,"16, 3, 5, 58, 6, 64, 67, 72",down
+3022,49999,22 Toorak Rd,Toorak Rd/St Kilda Rd #22,,58,down
+3052,18221,119 Wells St & Park St,Wells St/Park St #119,,"16, 3, 58, 67, 72",up
+3053,18222,118 Sturt St,Sturt St/Kings Way #118,,"16, 3, 58, 67, 72",up
+3055,18233,116 City Rd,City Rd/Kings Way #116,,"3, 58, 67",up
+3057,18450,115 Casino/Southbank,Casino/Southbank/Queens Bridge St #115,,"3, 58, 67",up
+3058,18465,1 Flinders St,Flinders St/Queens Bridge St #1,,"3, 58, 67",up
+3061,18469,4 Collins St,Collins St/William St #4,,"3, 58, 67",up
+3062,18199,5 Bourke St,Bourke St/William St #5,,"3, 58, 67",up
+3064,18201,7 Flagstaff Station,Flagstaff Station/William St #7,,"3, 58, 67",up
+3066,18206,9 Queen Victoria Market ,Queen Victoria Market/Peel St #9,,58,up
+3067,18203,10 Victoria St,Victoria St/Peel St #10,,58,up
+3068,20493,11 Queensberry St,Queensberry St/Peel St #11,,58,up
+3069,20490,12 Flemington Rd,Flemington Rd/Peel St #12,,58,up
+3070,19591,14 Royal Melbourne Hospital,Royal Melbourne Hospital/Flemington Rd #14,,"57, 58, 59",up
+3071,19699,15 Murphy St,Murphy St/Flemington Rd #15,,"57, 58, 59",up
+3074,19594,19 Royal Children’s Hospital,Royal Childrens Hospital/Flemington Rd #19,,"57, 58, 59",up
+3101,19696,1 Melbourne University,Melbourne University/Swanston St #1,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3103,19694,3 Lincoln Square ,Lincoln Square/Swanston St #3,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3104,19693,4 Queensberry St,Queensberry St/Swanston St #4,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3107,19691,7 RMIT University ,RMIT University/Swanston St #7,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3108,19689,8 Melbourne Central Station,Melbourne Central Station/Swanston St #8,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3110,19687,10 Bourke Street Mall,Bourke Street Mall/Swanston St #10,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3111,19686,11 Collins St & Swanston St,Collins St/Swanston St #11,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3113,19685,13 Flinders Street Station,Flinders Street Station/Swanston St #13,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3114,19684,14 Arts Precinct,Arts Precinct/St Kilda Rd #14,,"1, 16, 3, 5, 6, 64, 67, 72",up
+3117,46880,17 Grant St - Police Memorial ,Grant St-Police Memorial/St Kilda Rd #17,,"16, 3, 5, 6, 64, 67, 72",up
+3119,19679,19 Shrine of Remembrance ,Shrine of Remembrance/St Kilda Rd #19,,"16, 3, 5, 6, 64, 67, 72",up
+3120,46831,20 Anzac Station,Anzac Station/St Kilda Rd #20,,"16, 3, 5, 58, 6, 64, 67, 72",up
+3153,18219,119 Wells St & Park St,Wells St/Park St #119,,"16, 3, 58, 67, 72",down
+3156,18217,117 York St,York St/Kings Way #117,,"3, 58, 67",down
+3159,18215,115 Casino/Southbank ,Casino/Southbank/Queens Bridge St #115,,"3, 58, 67",down
+3160,18214,1 Flinders St,Flinders St/Queens Bridge St #1,,"3, 58, 67",down
+3163,18211,4 Collins St,Collins St/William St #4,,"3, 58, 67",down
+3164,18210,5 Bourke St,Bourke St/William St #5,,"3, 58, 67",down
+3166,18208,7 Flagstaff Station,Flagstaff Station/William St #7,,"3, 58, 67",down
+3168,18205,9 Queen Victoria Market ,Queen Victoria Market/Peel St #9,,58,down
+3169,18204,10 Victoria St,Victoria St/Peel St #10,,58,down
+3170,20492,11 Queensberry St,Queensberry St/Peel St #11,,58,down
+3171,20491,12 Flemington Rd,Flemington Rd/Peel St #12,,58,down
+3173,19253,14 Royal Melbourne Hospital,Royal Melbourne Hospital/Flemington Rd #14,,"57, 58, 59",down
+3174,20482,15 Murphy St & Flemington Rd,Murphy St/Flemington Rd #15,,"57, 58, 59",down
+3177,19256,19 Royal Children’s Hospital,Royal Childrens Hospital/Flemington Rd #19,,"57, 58, 59",down
+3178,22612,116 City Rd,City Rd/Kings Way #116,,"3, 58, 67",down
+3201,17848,"1 Southern Cross Station, Spencer Street",Southern Cross Station/Bourke St #1,,"86, 96",down
+3203,17597,3 William St,William St/Bourke St #3,,"86, 96",down
+3204,17596,4 Queen St,Queen St/Bourke St #4,,"86, 96",down
+3205,17594,5 Bourke Street Mall,Bourke Street Mall/Bourke St #5,,"86, 96",down
+3206,17593,6 Swanston St,Swanston St/Bourke St #6,,"86, 96",down
+3207,17591,7 Russell St,Russell St/Bourke St #7,,"86, 96",down
+3209,17882,9 Spring St,Spring St/Bourke St #9,,"86, 96",down
+3210,17880,10 Parliament Station,Parliament Station/Nicholson St #10,,"35, 86, 96","down, up"
+3212,17878,11 Melbourne Museum,Melbourne Museum/Nicholson St #11,,"86, 96",down
+3252,18192,120 Lonsdale St,Lonsdale St/Spencer St #120,,"109, 12, 86","down, up"
+3254,18194,"122 Southern Cross Station, Collins St",Southern Cross Railway Station/Spencer St #122,,"109, 12, 96",down
+3256,18196,124 Batman Park - Flinders St,Batman Park/Spencer St #124,,"109, 12, 96",down
+3257,18197,124A Casino/MCEC,Casino/MCEC/Clarendon St #124A,,"109, 12, 96",down
+3301,17849,"1 Southern Cross Station, Spencer Street",Southern Cross Station/Bourke St #1,,"86, 96",up
+3303,17885,3 William St,William St/Bourke St #3,,"86, 96",up
+3304,17886,4 Queen St,Queen St/Bourke St #4,,"86, 96",up
+3305,17887,5 Bourke Street Mall,Bourke Street Mall/Bourke St #5,,"86, 96",up
+3306,17888,6 Swanston St,Swanston St/Bourke St #6,,"86, 96",up
+3307,17889,7 Russell St,Russell St/Bourke St #7,,"86, 96",up
+3309,17891,9 Spring St,Spring St/Bourke St #9,,"86, 96",up
+3310,17892,10 Parliament Station,Parliament Station/Nicholson St #10,,"86, 96",up
+3312,17894,11 Melbourne Museum,Melbourne Museum/Nicholson St #11,,"86, 96",up
+3351,18190,119 La Trobe St,La Trobe St/Spencer St #119,,"109, 12, 86","down, up"
+3352,18189,120 Lonsdale St,Lonsdale St/Spencer St #120,,"109, 12, 86","down, up"
+3354,18187,"122 Southern Cross Station, Collins St",Southern Cross Railway Station/Spencer St #122,,"109, 12, 96",up
+3356,18186,124 Batman Park - Flinders St,Batman Park/Spencer St #124,,"109, 12, 96",up
+3357,18185,124A Casino/MCEC,Casino/MCEC/Clarendon St #124A,,"109, 12, 96",up
+3396,47493,D18 Victoria Harbour Docklands,Victoria Harbour Docklands/Collins St #D18,,"11, 48",up
+3397,46873,D17 Collins Landing,Collins Landing/Collins St #D17,,"11, 48",up
+3398,43475,D16 Harbour Esp,Harbour Esp/Collins St #D16,,"11, 48",up
+3399,43476,D15 Batman's Hill,Batman's Hill/Collins St #D15,,"11, 48",up
+3400,43477,D14 Southern Cross Station,Southern Cross Station/Collins St #D14,,"11, 48",up
+3401,17906,"1 Southern Cross Station, Spencer Street",Southern Cross Station/Collins St #1,,"109, 11, 12, 48",up
+3403,17908,3 William St,William St/Collins St #3,,"109, 11, 12, 48",up
+3405,17910,5 Elizabeth St,Elizabeth St/Collins St #5,,"109, 11, 12, 48",up
+3406,17911,6 Town Hall,Melbourne Town Hall/Collins St #6,,"109, 11, 12, 48",up
+3408,22152,7 101 Collins St,101 Collins St/Collins St #7,,"109, 11, 12, 48",up
+3409,17914,8 Spring St & Collins St,Spring St/Collins St #8,,"109, 11, 12, 48",up
+3410,17915,10 Parliament Station,Parliament Station/Macarthur St #10,,"109, 11, 12",up
+3411,18006,11 Albert St,Albert St/Gisborne St #11,,"109, 11, 12",up
+3412,18051,12 St Vincent's Plaza,St Vincents Plaza/Victoria Pde #12,,"109, 12, 30, 86",up
+3497,43474,D17 Collins Landing,Collins Landing/Collins St #D17,,"11, 48",down
+3498,43480,D16 Harbour Esp,Harbour Esp/Collins St #D16,,"11, 48",down
+3499,43473,D15 Batman's Hill,Batman's Hill/Collins St #D15,,"11, 48",down
+3500,43472,D14 Southern Cross Station,Southern Cross Station/Collins St #D14,,"11, 48",down
+3501,17905,"1 Southern Cross Station, Spencer Street",Southern Cross Station/Collins St #1,,"109, 11, 12, 48",down
+3503,17903,3 William St,William St/Collins St #3,,"109, 11, 12, 48",down
+3505,17902,5 Elizabeth St,Elizabeth St/Collins St #5,,"109, 11, 12, 48",down
+3506,17901,6 Town Hall,Melbourne Town Hall/Collins St #6,,"109, 11, 12, 48",down
+3508,22153,7 101 Collins St,101 Collins St/Collins St #7,,"109, 11, 12, 48",down
+3509,17898,8 Spring St & Collins St,Spring St/Collins St #8,,"109, 11, 12, 48",down
+3510,17897,10 Parliament Station,Parliament Station/Macarthur St #10,,"109, 11, 12",down
+3511,17896,11 Albert St,Albert St/Gisborne St #11,,"109, 11, 12",down
+3512,17895,12 St Vincent's Plaza,St Vincents Plaza/Victoria Pde #12,,"109, 11, 12, 30, 86",down
+3550,18040,D1 Stadium Precinct - La Trobe St,Docklands Stadium/La Trobe St  #D1,,"30, 35, 86",up
+3551,46864,1 Spencer St,Spencer St/La Trobe St #1,,"109, 12, 30, 35",up
+3553,46865,3 Flagstaff Station,Flagstaff Station/La Trobe St  #3,,"109, 12, 30, 35",up
+3555,18045,"5 Melbourne Central Station, Elizabeth Street",Melbourne Central Station/La Trobe St  #5,,"109, 12, 30, 35",up
+3556,18046,"6 Melbourne Central Station, Swanston Street",Melbourne Central & State Library stations/La Trobe St (Melb... #6,,"109, 12, 30, 35",up
+3558,46867,8 Exhibition St,Exhibition St/La Trobe St #8,,"109, 12, 30, 35",up
+3559,18049,9 Victoria St,Victoria St/La Trobe St #9,,"109, 12, 30, 35",up
+3560,18050,10 Nicholson St,Nicholson St/Victoria Pde #10,,"109, 12, 30, 35",up
+3594,18038,"D11 Waterfront City, Docklands",Waterfront City/Docklands Dr #D11,,"35, 70, 86",up
+3595,18039,D10 NewQuay & Docklands Dr,NewQuay Prom/Docklands Dr #D10,,"35, 70, 86",up
+3596,18052,D2 Central Pier & Harbour Esp,Central Pier/Harbour Esp #D2,,"30, 35, 70, 75, 86",up
+3597,18053,D3 Stadium Precinct - Bourke St,Stadium Precinct - Bourke St/Harbour Esp #D3,,"70, 75",up
+3598,18054,D4 Docklands Park & Harbour Esp,Docklands Park/Harbour Esp #D4,,"70, 75",up
+3599,18055,D5 The Goods Shed & McCrae St,The Goods Shed/Wurundjeri Way #D5,,"70, 75",up
+3600,18056,D6 Flinders St West & Flinders St,Flinders Street West/Flinders St #D6,,"48, 70, 75",up
+3601,21231,1 Spencer St,Spencer St/Flinders St #1,,"48, 70, 75",up
+3602,21234,2 Melbourne Aquarium,Melbourne Aquarium/Flinders St #2,,"48, 70, 75",up
+3603,18087,3 Market St,Market St/Flinders St #3,,"48, 70, 75",up
+3604,18089,"4 Flinders Street Station, Elizabeth Street",Flinders Street Station/Flinders St #4,,"48, 70, 75",up
+3605,18090,"5 Flinders Street Station, Swanston Street",Flinders Street Station/Flinders St #5,,"48, 70, 75",up
+3606,18091,6 Russell St,Russell St/Flinders St #6,,"48, 70, 75",up
+3608,18092,8 Spring St,Spring St/Flinders St #8,,"48, 75",up
+3609,18093,9 Lansdowne St,Lansdowne St/Wellington Pde #9,,"48, 75",up
+3610,18094,10 Jolimont Rd,Jolimont Rd/Wellington Pde #10,,"48, 75",up
+3611,18095,11 Jolimont Station/MCG & Wellington Pde,Jolimont Station-MCG/Wellington Pde #11,,"48, 75",up
+3613,18097,13 Simpson St,Simpson St/Wellington Pde #13,,"48, 75",up
+3614,18098,14 Punt Rd,Punt Rd/Wellington Pde #14,,"48, 75",up
+3622,22903,7A William Barak Bridge,William Barak Bridge/Melbourne Park #7A,,70,up
+3623,18108,7B Rod Laver Arena,Rod Laver Arena/MCG Gates 1-3 #7B,,70,up
+3624,18116,7C MCG - John Cain Arena,MCG Gates 4-7/John Cain Arena #7C,,70,up
+3625,18118,7D AAMI Park,Olympic Boulevard #7D,yes,70,up
+3650,20981,D1 Stadium Precinct - La Trobe St,Docklands Stadium/La Trobe St  #D1,,"30, 86",down
+3651,46863,1 Spencer St,Spencer St/La Trobe St #1,,"109, 12, 30",down
+3653,18033,3 Flagstaff Station,Flagstaff Station/La Trobe St  #3,,"109, 12, 30",down
+3655,46866,"5 Melbourne Central Station, Elizabeth Street",Melbourne Central Station/La Trobe St  #5,,"109, 12, 30",down
+3656,18030,"6 Melbourne Central Station, Swanston Street",Melbourne Central & State Library stations/La Trobe St (Melb... #6,,"109, 12, 30",down
+3658,46868,8 Exhibition St,Exhibition St/La Trobe St #8,,"109, 12, 30",down
+3659,18010,9 La Trobe St,La Trobe St/Victoria St #9,,"109, 12, 30",down
+3660,18009,10 Nicholson St,Nicholson St/Victoria Pde #10,,"12, 30, 86",down
+3695,18037,D10 NewQuay,New Quay Prom/Docklands Dr #D10,yes,"35, 70, 86","down, up"
+3696,18183,D2 Central Pier & Harbour Esp,Central Pier/Harbour Esp #D2,,"30, 35, 70, 75, 86","down, up"
+3697,18182,D3 Stadium Precinct - Bourke St,Stadium Precinct - Bourke St/Harbour Esp #D3,,"35, 70, 75","down, up"
+3698,18181,D4 Docklands Park & Harbour Esp,Docklands Park/Harbour Esp #D4,,"35, 70, 75","down, up"
+3699,18180,D5 The Goods Shed & McCrae St,The Goods Shed/Wurundjeri Way #D5,,"35, 70, 75","down, up"
+3700,18179,D6 Flinders St West & Flinders St,Flinders Street West/Flinders St #D6,,"35, 48, 70, 75","down, up"
+3701,21232,1 Spencer St,Spencer St/Flinders St #1,,"35, 48, 70, 75","down, up"
+3702,21233,2 Melbourne Aquarium,Melbourne Aquarium/Flinders St #2,,"35, 48, 70, 75","down, up"
+3703,18178,3 Market St,Market St/Flinders St #3,,"35, 48, 70, 75","down, up"
+3704,18176,"4 Flinders Street Station, Elizabeth Street",Flinders Street Station/Flinders St #4,,"35, 48, 70, 75","down, up"
+3705,18175,"5 Flinders Street Station, Swanston Street",Flinders Street Station/Flinders St #5,,"35, 48, 70, 75","down, up"
+3706,18174,6 Russell St,Russell St/Flinders St #6,,"35, 48, 70, 75","down, up"
+3708,18105,8 Spring St,Spring St/Flinders St #8,,"35, 48, 75","down, up"
+3709,18104,9 Lansdowne St,Lansdowne St/Wellington Pde #9,,"48, 75",down
+3710,18103,10 Jolimont Rd,Jolimont Rd/Wellington Pde #10,,"48, 75",down
+3711,18102,11 Jolimont Station/MCG & Wellington Pde,Jolimont Station-MCG/Wellington Pde #11,,"48, 75",down
+3713,18100,13 Simpson St,Simpson St/Wellington Pde #13,,"48, 75",down
+3714,18099,14 Punt Rd,Punt Rd/Bridge Rd #14,,"48, 75",down
+3723,22904,7A William Barak Bridge,William Barak Bridge/Melbourne Park #7A,,70,down
+3724,18172,7B Rod Laver Arena,Rod Laver Arena/MCG Gates 1-3 #7B,,70,down
+3725,18161,7C MCG - John Cain Arena,MCG Gates 4-7/John Cain Arena #7C,,70,down
+3726,18155,7D AAMI Park,Olympic Boulevard #7D,yes,70,down
+3801,17850,1 Flinders Street Station,Flinders Street Station/Elizabeth St #1,,"19, 57, 59",up
+3802,17851,2 Collins St,Collins St/Elizabeth St #2,,"19, 57, 59",up
+3803,17852,3 Bourke Street Mall,Bourke Street Mall/Elizabeth St #3,,"19, 57, 59",up
+3805,17854,5 Melbourne Central Station,Melbourne Central Station/Elizabeth St #5,,"19, 57, 59",up
+3807,17856,7 Queen Victoria Market,Queen Victoria Market/Elizabeth St #7,,"19, 57, 59",up
+3809,17866,9 Haymarket,Haymarket/Elizabeth St #9,,"19, 57, 59",up
+3810,17867,10 Royal Melbourne Hospital,Parkville Station-Royal Melbourne Hospital/Royal Pde (Melbo... #10,,19,up
+3818,17857,8 Peel St,Peel St/Victoria St #8,,57,up
+3820,17859,10 Chetwynd St,Chetwynd St/Victoria St #10,,57,up
+3822,19590,12 North Melbourne Town Hall & Errol St,North Melbourne Town Hall/Errol St #12,,57,up
+3824,18541,14 Abbotsford St,Abbotsford St/Queensberry St #14,,57,up
+3825,18540,15 Arden St,Arden St/Abbotsford St #15,,57,up
+3826,18539,16 Haines St,Haines St/Abbotsford St #16,,57,up
+3829,18536,19 Abbotsford St Interchange,Abbotsford St Interchange/Abbotsford St #19,,57,up
+3902,17876,2 Collins St,Collins St/Elizabeth St #2,,"19, 57, 59",down
+3903,17875,3 Bourke Street Mall,Bourke Street Mall/Elizabeth St #3,,"19, 57, 59",down
+3905,17873,5 Melbourne Central Station,Melbourne Central Station/Elizabeth St #5,,"19, 57, 59",down
+3907,17871,7 Queen Victoria Market,Queen Victoria Market/Elizabeth St #7,,"19, 57, 59",down
+3909,17869,9 Haymarket,Haymarket/Elizabeth St #9,,"19, 57, 59",down
+3910,17868,10 Royal Melbourne Hospital,Parkville Station-Royal Melbourne Hospital/Royal Pde (Parkv... #10,,19,down
+3918,17864,8 Peel St,Peel St/Victoria St #8,,57,down
+3920,17862,10 Chetwynd St,Chetwynd St/Victoria St #10,,57,down
+3922,19251,12 North Melbourne Town Hall & Errol St,North Melbourne Town Hall/Queensberry St #12,,57,down
+3924,18061,14 Queensberry St,Queensberry St/Abbotsford St #14,,57,down
+3925,18060,15 Arden St,Arden St/Abbotsford St #15,,57,down
+3926,18059,16 Haines St,Haines St/Abbotsford St #16,,57,down
+3929,17961,19 Abbotsford St Interchange,Abbotsford St Interchange/Abbotsford St #19,,57,down
+4036,18622,36 Prahran,Prahran/Chapel St #36,,78,up
+4037,18621,37 Carlisle St,Carlisle St/Chapel St #37,,78,up
+4038,18618,38 Inkerman St,Inkerman St/Chapel St #38,,78,up
+4039,18617,39 Argyle St,Argyle St/Chapel St #39,,78,up
+4040,18616,40 Alma Rd,Alma Rd/Chapel St #40,,78,up
+4041,18615,41 St Michael's Grammar School,St Michaels Grammar School/Chapel St #41,,78,up
+4042,18614,42 Dandenong Rd,Dandenong Rd/Chapel St #42,,78,up
+4043,18613,43 Windsor Station,Windsor Railway Station/Chapel St #43,,78,up
+4044,18612,44 Duke St,Duke St/Chapel St #44,,78,up
+4045,18611,45 High St,High St/Chapel St #45,,78,up
+4046,18610,46 Chatham St,Chatham St/Chapel St #46,,78,up
+4047,18609,47 Commercial Rd,Commercial Rd/Chapel St #47,,78,up
+4048,18608,48 Cliff St,Cliff St/Chapel St #48,,78,up
+4049,18607,49 Arthur St,Arthur St/Chapel St #49,,78,up
+4050,18606,50 Toorak Rd,Toorak Rd/Chapel St #50,,78,up
+4051,18605,51 Malcolm St,Malcolm St/Chapel St #51,,78,up
+4053,18603,53 Howard St,Howard St/Church St #53,,78,up
+4054,18602,54 Balmain St,Cotter St/Church St #54,yes,78,up
+4055,18601,55 Adelaide St,Adelaide St/Church St #55,,78,up
+4057,18599,57 Swan St,Swan St/Church St #57,,78,up
+4058,18598,58 Gipps St,Gipps St/Church St #58,,78,up
+4059,18597,59 St Ignatius Church,St Ignatius Church/Church St #59,,78,up
+4060,18596,60 Abinger St,Abinger St/Church St #60,,78,up
+4061,18595,61 Bridge Rd,Bridge Rd/Church St #61,,78,up
+4062,18594,62 Highett St,Highett St/Church St #62,,78,up
+4063,18593,63 Tweedie Pl,Tweedie Pl/Church St #63,,78,up
+4064,18592,64 Elizabeth St,Elizabeth St/Church St #64,,78,up
+4137,19116,37 Carlise St,Carlisle St/Chapel St #37,yes,78,down
+4138,19113,38 Inkerman St,Inkerman St/Chapel St #38,,78,down
+4139,19112,39 Argyle St,Argyle St/Chapel St #39,,78,down
+4140,19111,40 Alma Rd,Alma Rd/Chapel St #40,,78,down
+4141,19110,41 St Michael's Grammar School,St Michaels Grammar School/Chapel St #41,,78,down
+4142,19109,42 Dandenong Rd,Dandenong Rd/Chapel St #42,,78,down
+4143,19108,43 Windsor Station,Windsor Railway Station/Chapel St #43,,78,down
+4144,19107,44 Duke St,Duke St/Chapel St #44,,78,down
+4145,19106,45 High St,High St/Chapel St #45,,78,down
+4146,19105,46 Chatham St,Chatham St/Chapel St #46,,78,down
+4147,19104,47 Commercial Rd,Malvern Rd/Chapel St #47,yes,78,down
+4148,19103,48 Wilson St,Wilson St/Chapel St #48,,78,down
+4149,19102,49 Palermo St,Palermo St/Chapel St #49,,78,down
+4150,19101,50 Toorak Rd,Toorak Rd/Chapel St #50,,78,down
+4151,19100,51 Malcolm St,Malcolm St/Chapel St #51,,78,down
+4153,19098,53 Howard St,Howard St/Church St #53,,78,down
+4154,19097,54 Cotter St,Balmain St/Church St #54,yes,78,down
+4155,19096,55 Gibbons St,Gibbons St/Church St #55,,78,down
+4156,19095,56 East Richmond Station,East Richmond Station/Church St #56,,78,down
+4157,19094,57 Swan St,Swan St/Church St #57,,78,down
+4158,19093,58 Gipps St,Gipps St/Church St #58,,78,down
+4159,19092,59 St Ignatius Church,St Ignatius Church/Church St #59,,78,down
+4160,19091,60 Abinger St,Abinger St/Church St #60,,78,down
+4161,19090,61 Bridge Rd,Bridge Rd/Church St #61,,78,down
+4162,19089,62 Highett St,Highett St/Church St #62,,78,down
+4163,19088,63 Kent St,Kent St/Church St #63,,78,down
+4164,19087,64 Baker St,Baker St/Church St #64,,78,down
+4165,18591,65 Victoria St,Victoria St/Church St #65,yes,78,"down, up"
+4233,18511,33 Chaucer St,Chaucer St/Ascot Vale Rd #33,,82,up
+4234,18512,34 Ascot Vale Rd,Maribyrnong Rd/Ascot Vale Rd #34,,82,up
+4235,18513,35 Moore St,Moore St/Maribyrnong Rd #35,,82,up
+4237,18515,37 Union Rd,Union Rd/Maribyrnong Rd #37,,82,up
+4249,18492,49 Waterford Ave,Waterford Ave/Wests Rd #49,,82,up
+4250,18493,50 Williamson Rd,Williamson Rd/Wests Rd #50,,82,up
+4251,18494,51 Highpoint Shopping Centre,Highpoint Shopping Centre/Rosamond Rd #51,,82,up
+4252,18495,52 River St,River St/Rosamond Rd #52,,82,up
+4253,18496,53 Maribyrnong Secondary College,Maribyrnong College/River St #53,,82,up
+4254,18497,54 Gordon St,Gordon St/River St #54,,82,up
+4255,18498,55 Lyric St & Gordon St,Lyric St/Gordon St #55,,82,up
+4256,18499,56 Edgewater Blvd,Edgewater Square/Gordon St #56,,82,up
+4257,18500,57 Titch St,Titch St/Gordon St #57,,82,up
+4258,18501,58 Ballarat Rd,Ballarat Rd/Gordon St #58,,82,up
+4259,18505,59 Droop St,Droop St/Ballarat Rd #59,,82,up
+4260,18506,60 Tiernan St,Tiernan St/Droop St #60,,82,up
+4261,18507,61 Geelong Rd,Geelong Rd/Droop St #61,,82,up
+4262,18508,62 Nicholson St,Nicholson St/Droop St #62,,82,up
+4263,18509,63 Footscray Market ,Footscray Market/Hopkins St #63,,82,up
+4333,17942,33 Chaucer St,Chaucer St/Ascot Vale Rd #33,,82,down
+4334,17941,34 Ascot Vale Rd,Ascot Vale Rd/Maribyrnong Rd #34,,82,down
+4335,17940,35 Moore St,Moore St/Maribyrnong Rd #35,,82,down
+4348,17918,48 Wests Rd,Raleigh Rd/Wests Rd #48,,82,down
+4349,17919,49 Waterford Ave,Waterford Ave/Wests Rd #49,,82,down
+4350,17920,50 Williamson Rd,Williamson Rd #50,,82,down
+4351,17921,51 Highpoint Shopping Centre,Highpoint Shopping Centre/Rosamond Rd #51,,82,down
+4352,17922,52 River St & Rosamond Rd,Rosamond Rd/River St #52,,82,down
+4353,17923,53 Maribyrnong Secondary College,Maribyrnong College/River St #53,,82,down
+4354,17924,54 Gordon St,Gordon St/River St #54,,82,down
+4355,17925,55 Lyric St,Lyric St/Gordon St #55,,82,down
+4356,17926,56 Edgewater Blvd,Edgewater Square/Gordon St #56,,82,down
+4357,17927,57 Titch St,Titch St/Gordon St #57,,82,down
+4358,17928,58 Ballarat Rd,Ballarat Rd/Gordon St #58,,82,down
+4359,17929,59 Droop St,Droop St/Ballarat Rd #59,,82,down
+4360,17930,60 Tiernan St,Tiernan St/Droop St #60,,82,down
+4361,17931,61 Geelong Rd,Geelong Rd/Droop St #61,,82,down
+4362,17932,62 Nicholson St,Nicholson St/Hopkins St #62,,82,down
+4363,17933,63 Footscray Market ,Footscray Market/Leeds St #63,,82,down
+4364,17934,64 Footscray Station,Footscray Station/Leeds St #64,yes,82,"down, up"
+8001,18663,32 Beaconsfield Pde,Beaconsfield Pde/Victoria Ave #32,yes,1,"down, up"
+8002,18451,64 Darling Rd & Waverley Rd,Darling Rd/Waverley Rd #64,yes,3,"down, up"
+8003,1575,52 Burke Rd,Burke Rd/Wattletree Rd #52,yes,5,"down, up"
+8004,16757,53 Malvern Rd,Malvern Rd/High St #53,yes,6,"down, up"
+8005,19338,139 Glenferrie Rd,Glenferrie Rd/Toorak Rd #139,,58,down
+8007,17877,1 Flinders Street Station,Flinders Street Station/Elizabeth St #1,,"19, 57, 59",down
+8008,46874,"D11 Waterfront City, Docklands",Waterfront City/Docklands Dr #D11,,"35, 70, 86","down, up"
+8009,18412,68 Nepean Hwy,East Brighton/Hawthorn Rd #68,yes,64,"down, up"
+8010,18411,68 Carnegie,Carnegie/Truganini Rd #68,yes,67,"down, up"
+8011,19036,70 Cotham Rd,Cotham Rd/Burke Rd #70,yes,72,"down, up"
+8012,46876,36 Prahran,Prahran/Chapel St #36,,78,down
+8013,20522,139 Acland St,Acland St #139,,96,down
+8014,19725,129 Beacon Cove,Beacon Cove/Light Rail #129,yes,109,"down, up"
+8015,4135,143 Fitzroy St,Fitzroy St/Park St #143,yes,12,"down, up"
+8018,46872,D18 Victoria Harbour Docklands,Victoria Harbour Docklands/Collins St #D18,,"11, 48",down
+9001,19368,135 Bell St,Bell St/Nicholson St #135,yes,1,"down, up"
+9002,18725,133 Moreland Station,Moreland Station/Moreland Rd #133,,"1, 19, 6",up
+9003,17306,40 Bakers Rd,North Coburg Terminus/Sydney Rd #40,yes,19,"down, up"
+9004,18566,51 Balwyn Rd,Balwyn Rd/Doncaster Rd #51,yes,48,"down, up"
+9005,18086,45 Bell St,Bell St/Melville Rd #45,yes,58,"down, up"
+9006,17944,49 Central Park Ave,Central Park Ave/Cordite Ave #49,yes,57,"down, up"
+9007,19482,59 Matthews Ave,Airport West/Matthews Ave #59,yes,59,"down, up"
+9008,19421,61 Elgar Rd,Elgar Rd/Riversdale Rd #61,yes,70,"down, up"
+9009,46875,75 Vermont South,Vermont South Shopping Centre/Burwood Hwy #75,,75,up
+9010,18591,65 Victoria St,Victoria St/Church St #65,yes,78,"down, up"
+9011,17934,64 Irving St,Footscray Station/Leeds St #64,yes,82,"down, up"
+9012,4174,71 McKimmies Rd,McKimmies Rd/Plenty Rd #71,,86,up
+9013,6147,23 Blyth St,Blyth St/Nicholson St #23,yes,96,"down, up"
+9014,46878,58 Box Hill Central,Box Hill Central/Whitehorse Rd #58,,109,up
+9015,4484,47 Regent St,West Preston/Gilbert Rd #47,yes,11,"down, up"
+9016,20595,80 Cotham Rd,Cotham Rd/Glenferrie Rd #80,yes,16,"down, up"
