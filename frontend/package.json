@@ -3,7 +3,7 @@
 	"private": true,
 	"version": "1.0.0",
 	"type": "module",
-	"homepage": "https://p4rrish.github.io/tram-stops",
+	"homepage": "https://catjamhyper.github.io/tram-stops",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc -b && vite build",
