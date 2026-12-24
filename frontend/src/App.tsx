@@ -1,12 +1,7 @@
 import Box from '@mui/material/Box';
-import { useStops } from './features/stops/api/get-stops';
-import { Typography } from '@mui/material';
+import { StopsView } from '@/features';
 
 export default function App() {
-    const { data, isPending, isError } = useStops();
-
-    if (isPending || isError) return;
-
     return (
         <Box
             sx={{
@@ -16,7 +11,7 @@ export default function App() {
                 display: 'flex',
             }}
         >
-            <Typography>{JSON.stringify(data, null, 2)}</Typography>
+            <StopsView />
         </Box>
     );
 }
