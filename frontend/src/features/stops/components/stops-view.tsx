@@ -1,4 +1,4 @@
-import { Typography } from '@mui/material';
+import { Box, Link, Typography } from '@mui/material';
 import { useStops } from '../api/get-stops';
 import { StopsTable } from './stops-table';
 import { useStopFilters } from '../hooks/use-stop-filters';
@@ -9,8 +9,21 @@ export const StopsView = () => {
     const { data, isPending, isError } = useStops();
     const { filters, setParam } = useStopFilters();
 
-    if (isPending) return <Typography>Loading...</Typography>;
-    if (isError) return <Typography>Error :(</Typography>;
+    if (isPending)
+        return (
+            <Typography variant="caption">
+                Loading data (please wait)...
+            </Typography>
+        );
+    if (isError)
+        return (
+            <Box sx={{ display: 'flex', flexDirection: 'row', gap: 1 }}>
+                <Typography variant="caption">something went wrong</Typography>
+                <Link href="/" variant="caption">
+                    (retry)
+                </Link>
+            </Box>
+        );
 
     const routes = [...new Set(data.flatMap((s) => s.routes))].sort(
         (a, b) => Number(a) - Number(b),
