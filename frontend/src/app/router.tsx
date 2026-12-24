@@ -8,7 +8,7 @@ const router = createBrowserRouter(
         { path: '/about', element: <AboutRoute /> },
     ],
     {
-        basename: '/tram-stops',
+        basename: import.meta.env.PROD ? '/tram-stops' : '/',
     },
 );
 
