@@ -1,4 +1,5 @@
 import {
+    Box,
     Link,
     Table,
     TableBody,
@@ -28,9 +29,8 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
     <>
         <TableContainer
             sx={{
-                maxHeight: '88vh',
+                maxHeight: '70vh',
                 overflow: 'auto',
-                mt: 0.5,
 
                 scrollbarWidth: 'thin',
                 scrollbarColor: 'rgba(128, 128, 128, 0.5) transparent',
@@ -98,8 +98,19 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
                 </TableBody>
             </Table>
         </TableContainer>
-        <Typography sx={{ fontSize: 10, mt: 0.5 }}>
-            number of stops: {stops.length}
-        </Typography>
+        <Box
+            sx={{
+                display: 'flex',
+                flexDirection: 'row',
+                justifyContent: 'space-between',
+                mt: 0.5,
+                fontSize: 10,
+            }}
+        >
+            <Typography sx={{ fontSize: 10 }}>
+                number of stops: {stops.length}
+            </Typography>
+            <Link href="/">(home/reset)</Link>
+        </Box>
     </>
 );
