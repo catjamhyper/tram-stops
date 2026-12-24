@@ -85,7 +85,6 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
                                     href={`https://tramtracker.com.au/pid.html#pid-page?tid=${s.tramtrackerId}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    sx={{ color: 'text.secondary' }}
                                 >
                                     {s.tramtrackerId}
                                 </Link>

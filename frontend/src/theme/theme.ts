@@ -14,6 +14,17 @@ export const theme = createTheme({
         },
     },
     components: {
+        MuiLink: {
+            defaultProps: {
+                color: 'text.secondary',
+                underline: 'hover',
+            },
+            styleOverrides: {
+                root: {
+                    cursor: 'pointer',
+                },
+            },
+        },
         MuiTooltip: {
             styleOverrides: {
                 tooltip: {
