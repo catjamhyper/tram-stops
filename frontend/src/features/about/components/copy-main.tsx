@@ -8,7 +8,7 @@ export const CopyMain = () => {
             <Typography variant="caption">
                 for some reason, i got it into my head that i needed to improve
                 the <AboutLink text={'tramtracker'} url={TRAMTRACKER_URL} /> web
-                UI. i spent most of 2026 using a dumphone, which meant that i
+                UI. i spent most of 2026 using a dumbphone, which meant that i
                 had to use the web version of tramtracker (
                 <AboutLink url={TRAMTRACKER_URL} text={'tramtracker.com.au'} />)
                 if i wanted to see if a tram was arriving soon (via my laptop
