@@ -10,10 +10,18 @@ export function ThemeToggle() {
         <Tooltip title={`Switch to ${mode === 'dark' ? 'light' : 'dark'} mode`}>
             <IconButton
                 onClick={() => setMode(mode === 'dark' ? 'light' : 'dark')}
-                size="small"
-                sx={{ color: 'text.secondary' }}
+                sx={{
+                    color: 'text.secondary',
+                    width: 24,
+                    height: 24,
+                    mt: -0.5,
+                }}
             >
-                {mode === 'dark' ? <LightModeOutlined /> : <DarkModeOutlined />}
+                {mode === 'dark' ? (
+                    <LightModeOutlined sx={{ fontSize: 18 }} />
+                ) : (
+                    <DarkModeOutlined sx={{ fontSize: 18 }} />
+                )}
             </IconButton>
         </Tooltip>
     );
