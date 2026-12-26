@@ -22,12 +22,7 @@ export const getStops = async (): Promise<Stop[]> => {
         cityDirection: s.city_direction,
         directions: split(s.direction),
     }));
-    // Numeric collation: 7 < 7A < 35 < 130A, then the Docklands "D" stops.
-    return stops.sort((a, b) =>
-        a.stopName.localeCompare(b.stopName, 'en', {
-            numeric: true,
-        }),
-    );
+    return stops;
 };
 
 export const useStops = () =>
