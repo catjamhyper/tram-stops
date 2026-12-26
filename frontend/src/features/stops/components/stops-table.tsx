@@ -9,43 +9,34 @@ import {
     TableHead,
     TableRow,
     TableSortLabel,
-    Tooltip,
     Typography,
 } from '@mui/material';
 import type { Stop } from '../types';
-import {
-    getNextSort,
-    sortStops,
-    type StopSort,
-} from '../utils/sort-stops';
+import { getNextSort, sortStops, type StopSort } from '../utils/sort-stops';
 
 interface TableColumn {
     label: string;
-    tooltip: string;
     key: keyof Stop;
 }
 
 const colHeaders: TableColumn[] = [
-    { label: 'ttracker', tooltip: 'tramtracker stop ID', key: 'tramtrackerId' },
+    { label: 'ttracker', key: 'tramtrackerId' },
     {
         label: 'GTFS',
-        tooltip: 'GTFS/Transport Victoria stop ID',
         key: 'gtfsId',
     },
-    { label: 'stop #', tooltip: 'stop number', key: 'stopNo' },
-    { label: 'stop', tooltip: 'stop name', key: 'stopName' },
+    { label: 'stop #', key: 'stopNo' },
+    { label: 'stop', key: 'stopName' },
     {
         label: 'routes',
-        tooltip: 'routes which service this stop',
         key: 'routes',
     },
     {
         label: 'city direction',
-        tooltip: 'city direction',
         key: 'cityDirection',
     },
-    { label: 'direction', tooltip: 'stop direction', key: 'directions' },
-    { label: 'suburb', tooltip: 'location of stop', key: 'suburb' },
+    { label: 'direction', key: 'directions' },
+    { label: 'suburb', key: 'suburb' },
 ];
 
 export const StopsTable = ({ stops }: { stops: Stop[] }) => {
@@ -90,57 +81,39 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => {
                     <TableHead>
                         <TableRow>
                             {colHeaders.map((c) => (
-                                <Tooltip
-                                    key={c.key}
-                                    title={c.tooltip}
-                                    placement="bottom-start"
-                                    slotProps={{
-                                        popper: {
-                                            modifiers: [
-                                                {
-                                                    name: 'offset',
-                                                    options: {
-                                                        offset: [0, -20],
-                                                    },
-                                                },
-                                            ],
-                                        },
-                                    }}
+                                <TableCell
+                                    sortDirection={
+                                        sort?.key === c.key
+                                            ? sort.direction
+                                            : false
+                                    }
                                 >
-                                    <TableCell
-                                        sortDirection={
+                                    <TableSortLabel
+                                        active={sort?.key === c.key}
+                                        direction={
                                             sort?.key === c.key
                                                 ? sort.direction
-                                                : false
+                                                : 'asc'
                                         }
-                                    >
-                                        <TableSortLabel
-                                            active={sort?.key === c.key}
-                                            direction={
-                                                sort?.key === c.key
-                                                    ? sort.direction
-                                                    : 'asc'
-                                            }
-                                            onClick={() => handleSort(c.key)}
-                                            sx={{
-                                                display: 'flex',
-                                                justifyContent: 'flex-start',
-                                                width: '100%',
-                                                cursor: 'pointer',
-                                                color: 'text.primary',
-                                                '& .MuiTableSortLabel-icon': {
-                                                    fontSize: 12,
+                                        onClick={() => handleSort(c.key)}
+                                        sx={{
+                                            display: 'flex',
+                                            justifyContent: 'flex-start',
+                                            width: '100%',
+                                            cursor: 'pointer',
+                                            color: 'text.primary',
+                                            '& .MuiTableSortLabel-icon': {
+                                                fontSize: 12,
+                                            },
+                                            '&.Mui-active .MuiTableSortLabel-icon':
+                                                {
+                                                    color: 'text.primary',
                                                 },
-                                                '&.Mui-active .MuiTableSortLabel-icon':
-                                                    {
-                                                        color: 'text.primary',
-                                                    },
-                                            }}
-                                        >
-                                            {c.label}
-                                        </TableSortLabel>
-                                    </TableCell>
-                                </Tooltip>
+                                        }}
+                                    >
+                                        {c.label}
+                                    </TableSortLabel>
+                                </TableCell>
                             ))}
                         </TableRow>
                     </TableHead>
