@@ -90,7 +90,7 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
                                 </Link>
                             </TableCell>
                             <TableCell>{s.gtfsId}</TableCell>
-                            <TableCell>{s.gtfsName}</TableCell>
+                            <TableCell>{s.stopName}</TableCell>
                             <TableCell>{s.routes.join(', ')}</TableCell>
                             <TableCell>{s.directions.join(', ')}</TableCell>
                         </TableRow>

@@ -1,13 +1,3 @@
-export type StopDto = {
-    tramtracker_id: string;
-    gtfs_stop_id: string;
-    tramtracker_name: string;
-    gtfs_name: string;
-    check: string;
-    route: string;
-    direction: string;
-};
-
 export type StopInfoDto = {
     tramtracker_id: string;
     gtfs_stop_id: string;
@@ -22,10 +12,10 @@ export type StopInfoDto = {
 export type Stop = {
     tramtrackerId: string;
     gtfsId: string;
-    tramtrackerName: string;
-    gtfsName: string;
-    needsCheck: boolean;
+    stopName: string;
     routes: string[];
+    suburb: string;
+    cityDirection: string;
     directions: string[];
 };
 

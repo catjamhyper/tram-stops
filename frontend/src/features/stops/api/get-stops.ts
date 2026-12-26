@@ -12,18 +12,18 @@ export const getStops = async (): Promise<Stop[]> => {
     const data = await apiGet<StopInfoDto[]>(
         `${import.meta.env.BASE_URL}stop-info-list.json`,
     );
-    const stops = data.map((s) => ({
+    const stops: Stop[] = data.map((s) => ({
         tramtrackerId: s.tramtracker_id,
         gtfsId: s.gtfs_stop_id,
-        tramtrackerName: s.stop_name.trim(),
-        gtfsName: s.stop_name,
-        needsCheck: false,
+        stopName: `${s.stop_name.trim()} #${s.flag_stop_no}`,
         routes: split(s.route),
+        suburb: s.suburb,
+        cityDirection: s.city_direction,
         directions: split(s.direction),
     }));
     // Numeric collation: 7 < 7A < 35 < 130A, then the Docklands "D" stops.
     return stops.sort((a, b) =>
-        a.tramtrackerName.localeCompare(b.tramtrackerName, 'en', {
+        a.stopName.localeCompare(b.stopName, 'en', {
             numeric: true,
         }),
     );

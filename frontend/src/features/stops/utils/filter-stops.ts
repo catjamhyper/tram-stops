@@ -7,7 +7,7 @@ export const filterStops = (
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
     return stops.filter((s) => {
         const text =
-            `${s.tramtrackerId} ${s.gtfsId} ${s.tramtrackerName} ${s.gtfsName}`.toLowerCase();
+            `${s.tramtrackerId} ${s.gtfsId} ${s.stopName}`.toLowerCase();
         return (
             words.every((w) => text.includes(w)) &&
             (!route || s.routes.includes(route)) &&
