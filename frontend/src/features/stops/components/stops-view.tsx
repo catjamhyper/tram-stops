@@ -6,7 +6,7 @@ import { StopFilters } from './stop-filters';
 import { filterStops } from '../utils/filter-stops';
 
 export const StopsView = () => {
-    const { data, isPending, isError } = useStops();
+    const { data, isPending, isError, error } = useStops();
     const { filters, setParam } = useStopFilters();
 
     if (isPending)
@@ -18,7 +18,7 @@ export const StopsView = () => {
     if (isError)
         return (
             <Box sx={{ display: 'flex', flexDirection: 'row', gap: 1 }}>
-                <Typography variant="caption">something went wrong</Typography>
+                <Typography variant="caption">{error.message}</Typography>
                 <Link href="/" variant="caption">
                     (retry)
                 </Link>

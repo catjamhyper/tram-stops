@@ -8,6 +8,17 @@ export type StopDto = {
     direction: string;
 };
 
+export type StopInfoDto = {
+    tramtracker_id: string;
+    gtfs_stop_id: string;
+    route: string;
+    flag_stop_no: string;
+    stop_name: string;
+    suburb: string;
+    direction: string;
+    city_direction: string;
+};
+
 export type Stop = {
     tramtrackerId: string;
     gtfsId: string;
