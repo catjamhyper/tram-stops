@@ -7,6 +7,8 @@ export const useStopFilters = () => {
         q: params.get('q') ?? '',
         route: params.get('route') ?? '',
         direction: params.get('direction') ?? '',
+        cityDirection: params.get('cityDirection') ?? '',
+        suburb: params.get('suburb') ?? '',
     };
 
     const setParam = (key: string, value: string) =>
@@ -21,5 +23,24 @@ export const useStopFilters = () => {
             { replace: true },
         );
 
-    return { filters, setParam };
+    const resetFilters = () =>
+        setParams(
+            (prev) => {
+                const next = new URLSearchParams(prev);
+                for (const key of [
+                    'q',
+                    'route',
+                    'direction',
+                    'cityDirection',
+                    'suburb',
+                    'page',
+                ]) {
+                    next.delete(key);
+                }
+                return next;
+            },
+            { replace: true },
+        );
+
+    return { filters, setParam, resetFilters };
 };

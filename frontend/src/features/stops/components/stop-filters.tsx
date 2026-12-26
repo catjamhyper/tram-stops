@@ -1,40 +1,79 @@
-import { MenuItem, Stack, TextField } from '@mui/material';
+import { Box, Button, MenuItem, Stack, TextField } from '@mui/material';
 import type { StopFilters as Filters } from '../types';
 
 type Props = {
     filters: Filters;
     routes: string[];
+    cityDirections: string[];
+    suburbs: string[];
     onChange: (key: string, value: string) => void;
+    onReset: () => void;
 };
 
-export const StopFilters = ({ filters, routes, onChange }: Props) => (
+export const StopFilters = ({
+    filters,
+    routes,
+    cityDirections,
+    suburbs,
+    onChange,
+    onReset,
+}: Props) => (
     <Stack direction={{ xs: 'column', md: 'row' }} spacing={1} sx={{ mb: 1 }}>
-        {/* Search */}
-        <TextField
-            size="small"
-            label="search name or stop id"
-            value={filters.q}
-            fullWidth
-            onChange={(e) => onChange('q', e.target.value)}
-            sx={{
-                flex: 1,
-                '& .MuiInputBase-root': {
-                    height: 32,
-                    fontSize: 11,
-                },
-                '& .MuiInputLabel-root': {
-                    fontSize: 11,
-                },
-            }}
-        />
-
-        {/* Route and Direction */}
-        <Stack
-            direction="row"
-            spacing={1}
+        <Box
             sx={{
                 flex: 1,
                 minWidth: 0,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 1,
+            }}
+        >
+            <TextField
+                size="small"
+                label="search name or stop id"
+                value={filters.q}
+                fullWidth
+                onChange={(e) => onChange('q', e.target.value)}
+                sx={{
+                    '& .MuiInputBase-root': {
+                        height: 32,
+                        fontSize: 11,
+                    },
+                    '& .MuiInputLabel-root': {
+                        fontSize: 11,
+                    },
+                }}
+            />
+            <Button
+                variant="text"
+                disableRipple
+                onClick={onReset}
+                sx={{
+                    alignSelf: 'flex-start',
+                    minHeight: 32,
+                    fontSize: 11,
+                    color: 'text.secondary',
+                    fontStyle: 'italic',
+                    p: 0.5,
+                    textDecoration: 'none',
+                    '&:hover': {
+                        backgroundColor: 'transparent',
+                        textDecoration: 'underline',
+                    },
+                }}
+            >
+                (Reset filters)
+            </Button>
+        </Box>
+
+        {/* Route and Direction */}
+        <Box
+            sx={{
+                flex: 1,
+                minWidth: 0,
+                display: 'grid',
+                gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+                gap: 1,
             }}
         >
             <TextField
@@ -96,6 +135,66 @@ export const StopFilters = ({ filters, routes, onChange }: Props) => (
                     Down
                 </MenuItem>
             </TextField>
-        </Stack>
+
+            <TextField
+                select
+                size="small"
+                label="city direction"
+                value={filters.cityDirection}
+                fullWidth
+                onChange={(e) => onChange('cityDirection', e.target.value)}
+                sx={{
+                    minWidth: 0,
+                    '& .MuiInputBase-root': {
+                        height: 32,
+                        fontSize: 11,
+                    },
+                    '& .MuiInputLabel-root': {
+                        fontSize: 11,
+                    },
+                }}
+            >
+                <MenuItem value="" sx={{ fontSize: 11 }}>
+                    All city directions
+                </MenuItem>
+                {cityDirections.map((cityDirection) => (
+                    <MenuItem
+                        key={cityDirection}
+                        value={cityDirection}
+                        sx={{ fontSize: 11 }}
+                    >
+                        {cityDirection}
+                    </MenuItem>
+                ))}
+            </TextField>
+
+            <TextField
+                select
+                size="small"
+                label="suburb"
+                value={filters.suburb}
+                fullWidth
+                onChange={(e) => onChange('suburb', e.target.value)}
+                sx={{
+                    minWidth: 0,
+                    '& .MuiInputBase-root': {
+                        height: 32,
+                        fontSize: 11,
+                    },
+                    '& .MuiInputLabel-root': {
+                        fontSize: 11,
+                    },
+                }}
+            >
+                <MenuItem value="" sx={{ fontSize: 11 }}>
+                    All suburbs
+                </MenuItem>
+                {suburbs.map((suburb) => (
+                    <MenuItem key={suburb} value={suburb} sx={{ fontSize: 11 }}>
+                        {suburb}
+                    </MenuItem>
+                ))}
+            </TextField>
+        </Box>
     </Stack>
 );
