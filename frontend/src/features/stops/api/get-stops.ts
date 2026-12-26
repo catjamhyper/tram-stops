@@ -15,6 +15,7 @@ export const getStops = async (): Promise<Stop[]> => {
     const stops: Stop[] = data.map((s) => ({
         tramtrackerId: s.tramtracker_id,
         gtfsId: s.gtfs_stop_id,
+        stopNo: parseInt(s.flag_stop_no, 10),
         stopName: `${s.stop_name.trim()} #${s.flag_stop_no}`,
         routes: split(s.route),
         suburb: s.suburb,

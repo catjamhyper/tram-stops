@@ -20,9 +20,12 @@ interface TableColum {
 const colHeaders: TableColum[] = [
     { label: 'ttracker', tooltip: 'tramtracker stop ID' },
     { label: 'GTFS', tooltip: 'GTFS/Transport Victoria stop ID' },
+    { label: 'stop #', tooltip: 'stop number' },
     { label: 'stop', tooltip: 'stop name' },
     { label: 'routes', tooltip: 'routes which service this stop' },
+    { label: 'city direction', tooltip: 'city direction' },
     { label: 'direction', tooltip: 'stop direction' },
+    { label: 'suburb', tooltip: 'location of stop' },
 ];
 
 export const StopsTable = ({ stops }: { stops: Stop[] }) => (
@@ -64,7 +67,7 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
                                             {
                                                 name: 'offset',
                                                 options: {
-                                                    offset: [0, -12],
+                                                    offset: [0, -20],
                                                 },
                                             },
                                         ],
@@ -90,9 +93,12 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => (
                                 </Link>
                             </TableCell>
                             <TableCell>{s.gtfsId}</TableCell>
+                            <TableCell>{s.stopNo}</TableCell>
                             <TableCell>{s.stopName}</TableCell>
                             <TableCell>{s.routes.join(', ')}</TableCell>
+                            <TableCell>{s.cityDirection}</TableCell>
                             <TableCell>{s.directions.join(', ')}</TableCell>
+                            <TableCell>{s.suburb}</TableCell>
                         </TableRow>
                     ))}
                 </TableBody>
