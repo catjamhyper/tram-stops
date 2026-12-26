@@ -13,6 +13,11 @@ import {
     Typography,
 } from '@mui/material';
 import type { Stop } from '../types';
+import {
+    getNextSort,
+    sortStops,
+    type StopSort,
+} from '../utils/sort-stops';
 
 interface TableColumn {
     label: string;
@@ -43,42 +48,17 @@ const colHeaders: TableColumn[] = [
     { label: 'suburb', tooltip: 'location of stop', key: 'suburb' },
 ];
 
-type SortDirection = 'asc' | 'desc';
-
 export const StopsTable = ({ stops }: { stops: Stop[] }) => {
-    const [sort, setSort] = useState<{
-        key: keyof Stop;
-        direction: SortDirection;
-    }>({ key: 'stopNo', direction: 'asc' });
-
-    const sortedStops = sort
-        ? [...stops].sort((a, b) => {
-              const aValue = a[sort.key];
-              const bValue = b[sort.key];
-              const comparison =
-                  typeof aValue === 'number' && typeof bValue === 'number'
-                      ? aValue - bValue
-                      : String(aValue).localeCompare(
-                            String(bValue),
-                            undefined,
-                            {
-                                numeric: true,
-                                sensitivity: 'base',
-                            },
-                        );
-              return sort.direction === 'asc' ? comparison : -comparison;
-          })
-        : stops;
+    const [sort, setSort] = useState<StopSort>({
+        key: 'gtfsId',
+        direction: 'asc',
+    });
 
     const handleSort = (key: keyof Stop) => {
-        setSort((current) => ({
-            key,
-            direction:
-                current?.key === key && current.direction === 'asc'
-                    ? 'desc'
-                    : 'asc',
-        }));
+        setSort((current) => getNextSort(current, key));
     };
+
+    const sortedStops = sortStops(stops, sort);
 
     return (
         <>
