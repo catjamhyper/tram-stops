@@ -142,20 +142,25 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => {
                     </TableBody>
                 </Table>
             </TableContainer>
-            <Box
-                sx={{
-                    display: 'flex',
-                    flexDirection: 'row',
-                    justifyContent: 'space-between',
-                    mt: 0.5,
-                    fontSize: 10,
-                }}
-            >
-                <Typography sx={{ fontSize: 10 }}>
-                    number of stops: {stops.length}
-                </Typography>
-                <Link href="/">(home/reset)</Link>
-            </Box>
+            {stops.length > 0 ? (
+                <Box sx={{ mt: 0.5, fontSize: 10 }}>
+                    <Typography sx={{ fontSize: 10 }}>
+                        number of stops: {stops.length}
+                    </Typography>
+                </Box>
+            ) : (
+                <Box
+                    sx={{
+                        display: 'flex',
+                        justifyContent: 'center',
+                        mt: 4,
+                    }}
+                >
+                    <Typography sx={{ fontSize: 11 }}>
+                        there are no stops to display.
+                    </Typography>
+                </Box>
+            )}
         </>
     );
 };
