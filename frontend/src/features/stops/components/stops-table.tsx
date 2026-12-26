@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
     Box,
     Link,
@@ -49,7 +49,7 @@ export const StopsTable = ({ stops }: { stops: Stop[] }) => {
         setSort((current) => getNextSort(current, key));
     };
 
-    const sortedStops = sortStops(stops, sort);
+    const sortedStops = useMemo(() => sortStops(stops, sort), [stops, sort]);
 
     return (
         <>

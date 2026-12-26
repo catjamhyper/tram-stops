@@ -7,24 +7,24 @@ export type StopSort = {
     direction: SortDirection;
 };
 
-export const sortStops = (stops: Stop[], sort: StopSort) =>
-    [...stops].sort((a, b) => {
-        const aValue = a[sort.key];
-        const bValue = b[sort.key];
-        const comparison =
-            typeof aValue === 'number' && typeof bValue === 'number'
-                ? aValue - bValue
-                : String(aValue).localeCompare(String(bValue), undefined, {
-                      numeric: true,
-                      sensitivity: 'base',
-                  });
-        return sort.direction === 'asc' ? comparison : -comparison;
-    });
+const collator = new Intl.Collator(undefined, {
+    numeric: true,
+    sensitivity: 'base',
+});
 
-export const getNextSort = (
-    current: StopSort,
-    key: keyof Stop,
-): StopSort => ({
+export const sortStops = (stops: Stop[], sort: StopSort) =>
+    stops
+        .map((stop) => ({ stop, value: stop[sort.key] }))
+        .sort(({ value: a }, { value: b }) => {
+            const comparison =
+                typeof a === 'number' && typeof b === 'number'
+                    ? a - b
+                    : collator.compare(String(a), String(b));
+            return sort.direction === 'asc' ? comparison : -comparison;
+        })
+        .map(({ stop }) => stop);
+
+export const getNextSort = (current: StopSort, key: keyof Stop): StopSort => ({
     key,
     direction:
         current.key === key && current.direction === 'asc' ? 'desc' : 'asc',
