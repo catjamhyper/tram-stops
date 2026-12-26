@@ -8,10 +8,14 @@ export const filterStops = (
     return stops.filter((s) => {
         const text =
             `${s.tramtrackerId} ${s.gtfsId} ${s.stopName}`.toLowerCase();
+        const matchesDirection =
+            direction === 'both'
+                ? s.directions.includes('up') && s.directions.includes('down')
+                : !direction || s.directions.includes(direction);
         return (
             words.every((w) => text.includes(w)) &&
             (!route || s.routes.includes(route)) &&
-            (!direction || s.directions.includes(direction))
+            matchesDirection
         );
     });
 };

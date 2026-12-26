@@ -84,7 +84,10 @@ export const StopFilters = ({ filters, routes, onChange }: Props) => (
                 }}
             >
                 <MenuItem value="" sx={{ fontSize: 11 }}>
-                    Both
+                    Either direction
+                </MenuItem>
+                <MenuItem value="both" sx={{ fontSize: 11 }}>
+                    Both directions
                 </MenuItem>
                 <MenuItem value="up" sx={{ fontSize: 11 }}>
                     Up
