@@ -12,7 +12,7 @@ export type StopInfoDto = {
 export type Stop = {
     tramtrackerId: string;
     gtfsId: string;
-    stopNo: number;
+    stopNo: string;
     stopName: string;
     routes: string[];
     suburb: string;
