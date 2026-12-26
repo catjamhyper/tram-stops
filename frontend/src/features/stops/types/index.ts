@@ -33,5 +33,4 @@ export type StopFilters = {
     q: string;
     route: string;
     direction: string;
-    check: boolean;
 };

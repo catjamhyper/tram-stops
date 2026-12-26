@@ -2,7 +2,7 @@ import type { Stop, StopFilters } from '../types';
 
 export const filterStops = (
     stops: Stop[],
-    { q, route, direction, check }: StopFilters,
+    { q, route, direction }: StopFilters,
 ) => {
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
     return stops.filter((s) => {
@@ -11,8 +11,7 @@ export const filterStops = (
         return (
             words.every((w) => text.includes(w)) &&
             (!route || s.routes.includes(route)) &&
-            (!direction || s.directions.includes(direction)) &&
-            (!check || s.needsCheck)
+            (!direction || s.directions.includes(direction))
         );
     });
 };

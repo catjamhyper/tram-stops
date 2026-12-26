@@ -7,7 +7,6 @@ export const useStopFilters = () => {
         q: params.get('q') ?? '',
         route: params.get('route') ?? '',
         direction: params.get('direction') ?? '',
-        check: params.get('check') === '1',
     };
 
     const setParam = (key: string, value: string) =>
