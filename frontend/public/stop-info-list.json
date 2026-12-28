@@ -14871,7 +14871,7 @@
     },
     {
         "tramtracker_id": "3820",
-        "gtfs_stop_id": "17859",
+        "gtfs_stop_id": "46905",
         "route": "57",
         "flag_stop_no": "10",
         "stop_name": "Chetwynd St & Victoria St",
@@ -14891,7 +14891,7 @@
     },
     {
         "tramtracker_id": "3824",
-        "gtfs_stop_id": "18541",
+        "gtfs_stop_id": "47935",
         "route": "57",
         "flag_stop_no": "14",
         "stop_name": "Abbotsford St & Queensberry St",
@@ -15001,7 +15001,7 @@
     },
     {
         "tramtracker_id": "3920",
-        "gtfs_stop_id": "17862",
+        "gtfs_stop_id": "46904",
         "route": "57",
         "flag_stop_no": "10",
         "stop_name": "Chetwynd St & Victoria St",
@@ -15011,7 +15011,7 @@
     },
     {
         "tramtracker_id": "3922",
-        "gtfs_stop_id": "19251",
+        "gtfs_stop_id": "47812",
         "route": "57",
         "flag_stop_no": "12",
         "stop_name": "North Melbourne Town Hall & Errol St",
@@ -15021,7 +15021,7 @@
     },
     {
         "tramtracker_id": "3924",
-        "gtfs_stop_id": "18061",
+        "gtfs_stop_id": "47934",
         "route": "57",
         "flag_stop_no": "14",
         "stop_name": "Queensberry St & Abbotsford St",
@@ -16000,46 +16000,6 @@
         "city_direction": "to Moonee Ponds"
     },
     {
-        "tramtracker_id": "8001",
-        "gtfs_stop_id": "18663",
-        "route": "1",
-        "flag_stop_no": "32",
-        "stop_name": "Beaconsfield Pde & Victoria Ave",
-        "suburb": "Albert Park",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8002",
-        "gtfs_stop_id": "18451",
-        "route": "3",
-        "flag_stop_no": "64",
-        "stop_name": "Darling Rd & Waverley Rd",
-        "suburb": "Malvern East",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8003",
-        "gtfs_stop_id": "1575",
-        "route": "5",
-        "flag_stop_no": "52",
-        "stop_name": "Burke Rd & Wattletree Rd",
-        "suburb": "Malvern East",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8004",
-        "gtfs_stop_id": "16757",
-        "route": "6",
-        "flag_stop_no": "53",
-        "stop_name": "Malvern Rd & High St",
-        "suburb": "Glen Iris",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
         "tramtracker_id": "8005",
         "gtfs_stop_id": "19338",
         "route": "58",
@@ -16070,36 +16030,6 @@
         "city_direction": "from City"
     },
     {
-        "tramtracker_id": "8009",
-        "gtfs_stop_id": "18412",
-        "route": "64",
-        "flag_stop_no": "68",
-        "stop_name": "Nepean Hwy & Hawthorn Rd",
-        "suburb": "Brighton East",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8010",
-        "gtfs_stop_id": "18411",
-        "route": "67",
-        "flag_stop_no": "68",
-        "stop_name": "Carnegie & Truganini Rd",
-        "suburb": "Carnegie",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8011",
-        "gtfs_stop_id": "19036",
-        "route": "72",
-        "flag_stop_no": "70",
-        "stop_name": "Cotham Rd & Whitehorse Rd",
-        "suburb": "Kew",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
         "tramtracker_id": "8012",
         "gtfs_stop_id": "46876",
         "route": "78",
@@ -16120,26 +16050,6 @@
         "city_direction": "from City"
     },
     {
-        "tramtracker_id": "8014",
-        "gtfs_stop_id": "19725",
-        "route": "109",
-        "flag_stop_no": "129",
-        "stop_name": "Beacon Cove",
-        "suburb": "Port Melbourne",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "8015",
-        "gtfs_stop_id": "4135",
-        "route": "12",
-        "flag_stop_no": "143",
-        "stop_name": "Fitzroy St & Park St",
-        "suburb": "St Kilda",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
         "tramtracker_id": "8018",
         "gtfs_stop_id": "46872",
         "route": "11, 48",
@@ -16150,16 +16060,6 @@
         "city_direction": "towards City"
     },
     {
-        "tramtracker_id": "9001",
-        "gtfs_stop_id": "19368",
-        "route": "1",
-        "flag_stop_no": "135",
-        "stop_name": "Bell St & Nicholson St",
-        "suburb": "Coburg",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
         "tramtracker_id": "9002",
         "gtfs_stop_id": "18725",
         "route": "1, 19, 6",
@@ -16167,66 +16067,6 @@
         "stop_name": "Moreland Station",
         "suburb": "Coburg",
         "direction": "up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9003",
-        "gtfs_stop_id": "17306",
-        "route": "19",
-        "flag_stop_no": "40",
-        "stop_name": "Bakers Rd & Sydney Rd",
-        "suburb": "Coburg North",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9004",
-        "gtfs_stop_id": "18566",
-        "route": "48",
-        "flag_stop_no": "51",
-        "stop_name": "Balwyn Rd & Doncaster Rd",
-        "suburb": "Balwyn North",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9005",
-        "gtfs_stop_id": "18086",
-        "route": "58",
-        "flag_stop_no": "45",
-        "stop_name": "Bell St & Melville Rd",
-        "suburb": "Pascoe Vale South",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9006",
-        "gtfs_stop_id": "17944",
-        "route": "57",
-        "flag_stop_no": "49",
-        "stop_name": "Central Park Ave & Cordite Ave",
-        "suburb": "Maribyrnong",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9007",
-        "gtfs_stop_id": "19482",
-        "route": "59",
-        "flag_stop_no": "59",
-        "stop_name": "Matthews Ave",
-        "suburb": "Airport West",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9008",
-        "gtfs_stop_id": "19421",
-        "route": "70",
-        "flag_stop_no": "61",
-        "stop_name": "Elgar Rd & Riversdale Rd",
-        "suburb": "Surrey Hills",
-        "direction": "down, up",
         "city_direction": "from City"
     },
     {
@@ -16240,26 +16080,6 @@
         "city_direction": "from City"
     },
     {
-        "tramtracker_id": "9010",
-        "gtfs_stop_id": "18591",
-        "route": "78",
-        "flag_stop_no": "65",
-        "stop_name": "Victoria St & Church St",
-        "suburb": "Richmond",
-        "direction": "down, up",
-        "city_direction": "to North Richmond"
-    },
-    {
-        "tramtracker_id": "9011",
-        "gtfs_stop_id": "17934",
-        "route": "82",
-        "flag_stop_no": "64",
-        "stop_name": "Irving St & Leeds St",
-        "suburb": "Footscray",
-        "direction": "down, up",
-        "city_direction": "to Footscray"
-    },
-    {
         "tramtracker_id": "9012",
         "gtfs_stop_id": "4174",
         "route": "86",
@@ -16270,16 +16090,6 @@
         "city_direction": "from City"
     },
     {
-        "tramtracker_id": "9013",
-        "gtfs_stop_id": "6147",
-        "route": "96",
-        "flag_stop_no": "23",
-        "stop_name": "Blyth St & Nicholson St",
-        "suburb": "Brunswick East",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
         "tramtracker_id": "9014",
         "gtfs_stop_id": "46878",
         "route": "109",
@@ -16287,26 +16097,6 @@
         "stop_name": "Box Hill Central",
         "suburb": "Box Hill",
         "direction": "up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9015",
-        "gtfs_stop_id": "4484",
-        "route": "11",
-        "flag_stop_no": "47",
-        "stop_name": "Regent St & Gilbert Rd",
-        "suburb": "Preston",
-        "direction": "down, up",
-        "city_direction": "from City"
-    },
-    {
-        "tramtracker_id": "9016",
-        "gtfs_stop_id": "20595",
-        "route": "16",
-        "flag_stop_no": "80",
-        "stop_name": "Cotham Rd & Glenferrie Rd",
-        "suburb": "Kew",
-        "direction": "down, up",
         "city_direction": "from City"
     }
 ]
